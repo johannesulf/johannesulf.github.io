@@ -1,18 +1,13 @@
 all:
 	bibm export bibliography.bib
-	pdflatex cv
+	pdflatex -interaction=batchmode cv
 	biber cv
-	pdflatex cv
-	pdflatex cv
-	rm -f *.log
-	rm -f *.bbl
-	rm -f *.bcf
-	rm -f *.blg
-	rm -f *.aux
-	rm -f *.xml
-	rm -f *.out
+	pdflatex -interaction=batchmode cv
+	pdflatex -interaction=batchmode cv
+	latexmk -c
+	rm cv.bbl
 
 clean:
-	rm -f *.pdf
+	rm -f cv.pdf
 	rm bibliography.bib
 
