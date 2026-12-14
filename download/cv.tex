@@ -3,11 +3,8 @@
 \usepackage[margin=0.7in]{geometry}
 
 \usepackage[T1]{fontenc}
-\usepackage{changepage}
 \usepackage{xcolor}
-\usepackage{enumitem}
 \definecolor{aublue}{HTML}{004FA2}
-\parindent 0pt
 \usepackage[parfill]{parskip}
 \usepackage{multicol}
 
@@ -15,8 +12,8 @@
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\usepackage[lastpage,user]{zref}
-\fancyfoot[C]{\thepage\ of \zpageref{LastPage}}
+\usepackage{lastpage}
+\fancyfoot[C]{\thepage\ of \pageref{LastPage}}
 
 \usepackage[style=numeric, backend=biber, sorting=none, maxbibnames=3, doi=false, giveninits=true, eprint=false]{biblatex}
 \addbibresource{bibliography.bib}
@@ -34,12 +31,9 @@
 \def\aj{{AJ}}
 \def\prd{{PRD}}
 
-% Thanks to "Audrey" from stackexchange placing the following snippets under public domain license, i.e. CC0.
-% https://tex.meta.stackexchange.com/questions/1255
-
 % Count citations in reverse order. See stackexchange answer by "Audrey".
 % https://tex.stackexchange.com/questions/21401
-% https://tex.stackexchange.com/users/4483
+% https://tex.meta.stackexchange.com/questions/1255
 \AtDataInput{%
   \csnumgdef{entrycount:\therefsection}{%
     \csuse{entrycount:\therefsection}+1}}
@@ -49,33 +43,14 @@
 
 \AtEveryBibitem{\iffieldsequal{eid}{pages}{\clearfield{pages}}{}}
 
-\renewenvironment{section}[1]
-  {
-  \medskip
-  {\color{aublue} \MakeUppercase{\bf #1}}
-  \smallskip
-  \hrule
-  \medskip
-  \begin{adjustwidth}{0.3cm}{}
-  }
-  {
-  \end{adjustwidth}
-  }
+\usepackage{titlesec}
+\titleformat{name=\section,numberless}{\color{aublue}\bfseries\MakeUppercase}{}{0pt}{}[\smallskip\hrule\medskip]
+\titlespacing*{\section}{0pt}{\medskipamount}{\smallskipamount}
+\newenvironment{cvsection}[1]{\section*{#1}\begingroup\leftskip=0.3cm\hyphenpenalty=10000 }{\par\endgroup}
 
-\newenvironment{ref-section}[1]
-  {
-  \medskip
-  {\color{aublue} \MakeUppercase{\bf #1}}
-  \smallskip
-  \hrule
-  \medskip
-  \begin{refsection}
-  }
-  {
-  \end{refsection}
-  }
+\newenvironment{cvrefsection}[1]{\section*{#1}\begin{refsection}}{\end{refsection}}
 
-\newcommand{\entry}[3]{{\bf #1} \hfill {#2} \\ {#3}}
+\newcommand{\entry}[3]{\textbf{#1} \hfill\ #2 \\ #3}
 
 \begin{document}
 
@@ -84,24 +59,24 @@
 \centerline{610-470-4833 $\vert$ jlange@american.edu $\vert$ johannesulf.github.io}
 \bigskip
 
-\begin{section}{Research Interests}
+\begin{cvsection}{Research Interests}
   Dark Energy, Gravitational Lensing, Galaxy Formation, Statistical Methods and Machine Learning
-\end{section}
+\end{cvsection}
 
-\begin{section}{Positions}
+\begin{cvsection}{Positions}
   \entry{American University}{08/2024 -- present}{Assistant Professor} \\
   \entry{University of Michigan}{09/2022 -- 07/2024}{Leinweber Center for Theoretical Physics Fellow} \\
   \entry{Stanford University}{09/2021 -- 08/2022}{Stanford--Santa Cruz Cosmology Postdoctoral Fellow} \\
   \entry{University of California, Santa Cruz}{09/2019 -- 08/2021}{Stanford--Santa Cruz Cosmology Postdoctoral Fellow}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Education}
+\begin{cvsection}{Education}
   \entry{Yale University}{08/2014 -- 08/2019}{M.Sc., M.Phil, Ph.D. in Astronomy} \\
   \entry{Ruprecht-Karls-Universität Heidelberg}{09/2012 -- 08/2014}{Master of Science in Physics} \\
   \entry{Freie Universität Berlin}{10/2009 -- 08/2012}{Bachelor of Science in Physics}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Teaching}
+\begin{cvsection}{Teaching}
   \entry{Instructor, American University}{Fall 2026}{Course: Reality after Einstein} \\
   \entry{Lab Instructor, American University}{Fall 2026}{Course: Principles of Physics I} \\
   \entry{Instructor, American University}{Fall 2025}{Course: Data Mining and Machine Learning for Natural Sciences} \\
@@ -114,9 +89,9 @@
   \entry{Teaching Fellow, Yale University}{Fall 2017, Fall 2014}{Course: Introduction to Astronomical Observing} \\
   \entry{Teaching Fellow, Yale University}{Fall 2015}{Course: Introduction to Cosmology} \\
   \entry{Teaching Fellow, Yale University}{Spring 2015}{Course: Gravity, Astrophysics, and Cosmology}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Advising}
+\begin{cvsection}{Advising}
   \entry{Elena Perez Alejandro (undergraduate)}{2026 -- present}{Topic: The Physical Origins of Galaxy Assembly Bias} \\
   \entry{Patrick Connelly (undergraduate)}{2026}{Topic: Supermassive Black Hole Growth in IllustrisTNG} \\
   \entry{Kimiko Queen (undergraduate)}{2026}{Topic: The Lensing-is-Low Problem with DECADE} \\
@@ -133,24 +108,24 @@
   \entry{Juliana Karp (undergraduate)}{2022 -- 2023}{Topic: Anisotropic Satellite Galaxy Quenching} \\
   \entry{Diana Blanco (graduate, co-adviser)}{2021 -- 2025}{Topic: Photometric Redshift Calibration} \\
   \entry{Enia Xhakaj (graduate, co-adviser)}{2019 -- 2023}{Topic: Gravitational Lensing} \\
-\end{section}
+\end{cvsection}
 
-\begin{ref-section}{First-Author Papers}
+\begin{cvrefsection}{First-Author Papers}
   \nocite{Lange2026_ApJ_1010_170, Lange2026_ApJ_998_263, Lange2024_OJAp_7_57, Lange2023_MNRAS_525_3181, Lange2023_MNRAS_520_5373, Lange2022_MNRAS_509_1779, Lange2021_MNRAS_502_2074, Lange2019_MNRAS_490_1870, Lange2019_MNRAS_488_5771, Lange2019_MNRAS_487_3112, Lange2019_MNRAS_482_4824, Lange2018_MNRAS_473_2830, Lange2016_ApJ_819_4, Lange2015_MNRAS_447_939, Lange2013_AA_551_89}
   \printbibliography[heading=none]
-\end{ref-section}
+\end{cvrefsection}
 
-\begin{ref-section}{Student-Led Papers}
+\begin{cvrefsection}{Student-Led Papers}
   \nocite{Fisher2026_arXiv_2611_8207, Queen2026_RNAAS_10_287, Doytcheva2024_ApJ_977_184, Karp2023_ApJ_949_13}
   \printbibliography[heading=none]
-\end{ref-section}
+\end{cvrefsection}
 
-\begin{ref-section}{Other Co-Author Papers}
+\begin{cvrefsection}{Other Co-Author Papers}
   \nocite{Ruggeri2026_OJAp_9_3639, Blanco2026_OJAp_9_3965, Semenaite2026_OJAp_9_2334, DESICollaboration2026_AJ_171_285, Porredon2026_OJAp_9_1342, Emas2026_OJAp_9_9886, Polzin2025_arXiv_2512_4465, Mitra2025_arXiv_2512_4889, Rauhut2025_OJAp_8_149, Heydenreich2025_arXiv_2506_1677, Kwiecien2025_PhRvD_111_3524, Blake2025_OJAp_8_24, Chen2024_PhRvD_110_3518, Mitra2024_MNRAS_533_3647, Yuan2024_MNRAS_533_589, Wang2024_ApJ_971_119, DESICollaboration2024_AJ_168_58, Xhakaj2024_MNRAS_530_4203, DESICollaboration2024_AJ_167_62, Hadzhiyska2023_MNRAS_525_4367, Ruggeri2023_MNRAS_525_3865, Wang2022_MNRAS_516_4003, DESICollaboration2022_AJ_164_207, Huang2022_MNRAS_515_4722, Xhakaj2022_MNRAS_514_2876, Dawson2022_arXiv_2203_7291, Leauthaud2022_MNRAS_510_6150, Wang2020_MNRAS_498_4450, vandenBosch2019_MNRAS_488_4984, Wang2019_MNRAS_488_3541, Zentner2019_MNRAS_485_1196, Campbell2018_MNRAS_477_359, Villarreal2017_MNRAS_472_1088, Nelson2016_ApJ_828_27, Momcheva2016_ApJS_225_27}
   \printbibliography[heading=none]
-\end{ref-section}
+\end{cvrefsection}
 
-\begin{section}{Invited Talks}
+\begin{cvsection}{Invited Talks}
   \entry{Particle Theory \& Cosmology Seminar}{04/2026}{Johns Hopkins University} \\
   \entry{Astronomy Seminar}{05/2025}{Carnegie EPL} \\
   \entry{Cosmology Seminar}{04/2025}{University of California, Berkeley} \\
@@ -168,9 +143,9 @@
   \entry{CCAPP Seminar}{01/2019}{Center for Cosmology and AstroParticle Physics} \\
   \entry{BCCP Seminar}{09/2018}{University of California, Berkeley} \\
   \entry{The Galaxy-Halo Connection Across Cosmic Time}{07/2017}{Kavli Institute for Theoretical Physics}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Outreach}
+\begin{cvsection}{Outreach}
   \entry{Public Observing Nights at AU, Washington, DC}{2024 -- present}{}
   \entry{KIPAC Public Lecture, Palo Alto, CA}{07/2022}{}
   \entry{Class at Stanford Splash, Palo Alto, CA}{11/2021}{}
@@ -181,9 +156,9 @@
   \entry{Member of Open Labs, Yale University, New Haven, CT}{2016 -- 2019}{}
   \entry{Tutor at New Haven Reads, New Haven, CT}{2015 -- 2018}{}
   \entry{Member of UCSB Physics Circus, UC Santa Barbara, Santa Barbara, CA}{2012}{}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Honors and Awards}
+\begin{cvsection}{Honors and Awards}
   \entry{Scialog Fellow, Research Corporation For Science Advancement}{}{}
   \entry{Brouwer Ph.D. Thesis Prize, Yale University}{}{}
   \entry{Cosmology Fellowship, UC Santa Cruz and Stanford University}{}{}
@@ -192,25 +167,25 @@
   \entry{DAAD (German Academic Exchange Service) Scholarship}{}{}
   \entry{Deutschlandstipendium National Scholarship Program}{}{}
   \entry{Ernst Reuter Scholarship, Free University of Berlin}{}{}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Leadership Roles}
+\begin{cvsection}{Leadership Roles}
   \entry{Co-Chair of the DESI Sustainability Committee}{2026 -- present}{}
   \entry{Co-Chair of the Roman External Synergies Science Focus Group}{2026 -- present}{}
   \entry{Co-Chair of the NASA Cosmic Structure Science Interest Group}{2025 -- present}{}
   \entry{Co-Chair of the DESI desilike Topical Group}{2024 -- present}{}
   \entry{Co-Chair of the DESI C$^3$ Working Group}{2022 -- 2024}{}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Committee Membership}
+\begin{cvsection}{Committee Membership}
   \entry{Stanford Physics Equity \& Inclusion Committee}{2021 -- 2022}{}
   \entry{DESI Professional Development Mentoring Program}{2021 -- 2025}{}
   \entry{DESI Early Career Scientists Committee}{2021 -- 2022}{}
   \entry{UCSC Astronomy Department Colloquium Committee}{2019 -- 2020}{}
   \entry{Yale Graduate Admissions Committee}{2018 -- 2019}{}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Reviewer Service}
+\begin{cvsection}{Reviewer Service}
   \entry{Astronomy \& Astrophysics}{}{}
   \entry{The Astrophysical Journal}{}{}
   \entry{Discover Space}{}{}
@@ -220,23 +195,23 @@
   \entry{Physical Review Letters}{}{}
   \entry{DESI Internal Reviewer}{}{}
   \entry{National Science Foundation}{}{}
-\end{section}
+\end{cvsection}
 
-\begin{section}{Scientific Organizing Committees}
+\begin{cvsection}{Scientific Organizing Committees}
   \entry{NASA's Physics of the Cosmos Early Career Workshop}{09/2025}{}
   \entry{KICP Workshop}{08/2023}{Lensing at Different Scales: Strong, Weak, and Synergies Between the Two} \\
   \entry{Michigan Cosmology Summer School 2023}{06/2023}{}
   \entry{KITP Online Conference}{08/2020}{The Galaxy-Halo Connection Across Cosmic Time: Recent Updates}\\
   \entry{KIPAC Online Workshop}{07/2020}{Precision Measurements and Modeling of Lensing and Clustering in the DESI Era}
-\end{section}
+\end{cvsection}
 
-\begin{section}{References}
+\begin{cvsection}{References}
     \begin{multicols*}{2}
     \entry{Frank C. van den Bosch}{}{Yale University\\frank.vandenosch@yale.edu} \\ \\
     \entry{Alexie Leauthaud}{}{University of California, Santa Cruz\\alexie@ucsc.edu} \columnbreak \\
     \entry{Andrew P. Hearin}{}{Argonne National Laboratory\\ahearin@anl.gov} \\ \\
     \entry{Dragan Huterer}{}{University of Michigan\\huterer@umich.edu}
     \end{multicols*}
-\end{section}
+\end{cvsection}
 
 \end{document}
