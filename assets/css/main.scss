@@ -74,3 +74,20 @@
 .fa-github {
   color: $text-color !important;
 }
+
+.masthead__inner-wrap {
+  padding: 0.25em 1em;
+}
+
+.greedy-nav {
+  min-height: 0;
+}
+
+.page__footer {
+  margin-top: 1.5em;
+
+  footer {
+    margin-top: 0.75em;
+    padding-bottom: 0.75em;
+  }
+}
