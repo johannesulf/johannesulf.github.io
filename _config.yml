@@ -13,6 +13,8 @@ minimal_mistakes_skin    : "dark"
 locale                   : "en-US"
 title                    : "Johannes U. Lange"
 title_separator          : "-"
+url                      : "https://johannesulf.github.io"
+repository               : "johannesulf/johannesulf.github.io"
 name                     : "Johannes Lange"
 
 # Site Author

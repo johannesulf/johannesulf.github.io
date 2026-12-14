@@ -7,7 +7,7 @@ toc: True
 toc_label: Content
 toc_sticky: true
 header:
-  overlay_image: /images/open_labs.webp
+  overlay_image: /images/open_labs.wepb
 ---
 
 I believe it is vital to make research accessible to the general public. I love conveying my passion for dark matter, dark energy, cosmology, and astronomy in general to a broader audience. I have given talks at local primary schools, Yale Open Labs science cafes, the New Haven Institute for Learning in Retirement, Astronomy on Tab events, the Yale Leitner Family Observatory, Stanford Splash, and KIPAC public lectures, among others.
@@ -23,8 +23,8 @@ I believe it is vital to make research accessible to the general public. I love 
 
 Below, you can find a selection of outreach talks I've given while at Stanford and Yale.
 
-<p align="center"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/sz9XwHBfdCw" title="YouTube video player" frameborder="1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/sz9XwHBfdCw" title="Outreach talk video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-<p align="center"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9_0DekpQC6g" title="YouTube video player" frameborder="1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/9_0DekpQC6g" title="Outreach talk video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-<p align="center"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fDyFu7IxTGY" title="YouTube video player" frameborder="1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/fDyFu7IxTGY" title="Outreach talk video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
