@@ -4,7 +4,7 @@ author_profile: true
 title: "Welcome to my Homepage!"
 header:
   overlay_image: /images/roman.jpg
-  caption: "Image Credit: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)"
+  caption: "Image Credit: NASA, STScI, Caltech/IPAC"
 ---
 
 # About Me
