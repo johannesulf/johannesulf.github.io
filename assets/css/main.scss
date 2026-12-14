@@ -38,8 +38,15 @@
   height: auto;
   margin: 1em;
 
-  &--left { float: left; }
-  &--right { float: right; }
+  &--left {
+    float: left;
+    margin-left: 0;
+  }
+
+  &--right {
+    float: right;
+    margin-right: 0;
+  }
 }
 
 .video-embed {
