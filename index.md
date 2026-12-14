@@ -3,7 +3,7 @@ layout: single
 author_profile: true
 title: "Welcome to my Homepage!"
 header:
-  overlay_image: /images/roman.jpg
+  overlay_image: /images/roman.webp
   caption: "Image Credit: NASA, STScI, Caltech/IPAC"
 ---
 
