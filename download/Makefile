@@ -6,6 +6,7 @@ all:
 	pdflatex -interaction=batchmode cv
 	latexmk -c
 	rm cv.bbl
+	rm bibliography.bib
 
 clean:
 	rm -f cv.pdf
