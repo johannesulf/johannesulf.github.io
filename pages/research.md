@@ -7,8 +7,8 @@ toc: true
 toc_label: Content
 toc_sticky: true
 header:
-  overlay_image: /images/blue_sim.webp
-  caption: "Image Credit: Mansfield & Diemer"
+  overlay_image: /images/rubin.webp
+  caption: "\"[All (Star) Trails Lead to Rubin](https://noirlab.edu/public/images/iotw2516a/)\" by NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/H. Stockebrand, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped and resized."
 ---
 
 # Research Interest
