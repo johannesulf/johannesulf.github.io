@@ -3,13 +3,13 @@ layout: single
 author_profile: true
 title: "Welcome to my Homepage!"
 header:
-  overlay_image: /images/jwst.jpg
-  caption: "Image Credit: NASA, ESA, CSA, and STScI"
+  overlay_image: /images/roman.jpg
+  caption: "Image Credit: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)"
 ---
 
 # About Me
 
-I'm an astrophysicist interested in galaxies, cosmology, and machine learning. My work focuses on analyzing large astronomical data sets to extract fundamental insights into our Universe. I'm a member of the Dark Energy Spectroscopic Instrument collaboration and also work with data from other large-scale galaxy surveys like the Dark Energy Survey, the Hyper Suprime-Cam survey, and the Kilo-Degree Survey. The following broad questions drive my research.
+I'm an astrophysicist interested in galaxies, cosmology, and machine learning. My work focuses on analyzing large astronomical data sets to extract fundamental insights into our Universe. I work with data from the Dark Energy Spectroscopic Instrument (DESI), the Nancy Grace Roman Space Telescope, the Vera Rubin Observatory, and other large astronomy surveys. The following broad questions drive my research.
 
 * What are the properties of dark energy and dark matter? Are they correctly predicted by the standard model of cosmology?
 * Does general relativity hold on cosmological scales? Does it correctly predict the observed cosmic gravitational lensing as well as the dynamics of galaxies?
