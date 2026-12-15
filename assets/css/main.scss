@@ -91,3 +91,48 @@
     padding-bottom: 0.75em;
   }
 }
+
+.student {
+  display: flex;
+  gap: 1.5em;
+  align-items: flex-start;
+  margin: 0 0 1.5em;
+  padding-top: 1.25em;
+  border-top: 1px solid $border-color;
+
+  &__photo {
+    flex: 0 0 9.5em;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;   // keeps faces in frame
+      border-radius: 0.6em;
+    }
+  }
+
+  &__body {
+    flex: 1;
+    min-width: 0;
+
+    h3 {
+      margin-top: 0;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  @media (max-width: 36em) {
+    flex-direction: column;
+
+    &__photo {
+      flex-basis: auto;
+      width: 9.5em;
+    }
+  }
+}
