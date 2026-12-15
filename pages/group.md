@@ -7,7 +7,8 @@ toc: True
 toc_label: Content
 toc_sticky: true
 header:
-  overlay_image: /images/yale_1.webp
+  overlay_image: /images/abell_3128.webp
+  caption: "\"[Abell 3128](hhttps://science.nasa.gov/asset/roman/abell-3128/)\" by NASA, Caltech/IPAC, STScI"
 ---
 
 <img src="{{ '/images/group.webp' | relative_url }}" alt="Group photo" class="group-photo">

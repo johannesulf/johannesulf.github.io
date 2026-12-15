@@ -3,8 +3,9 @@ layout: single
 author_profile: true
 title: "Welcome to my Homepage!"
 header:
-  overlay_image: /images/roman.webp
-  caption: "Image Credit: NASA, STScI, Caltech/IPAC"
+  overlay_image: /images/carina_nebula_complex.webp
+  caption: "NASA, STScI, Caltech/IPAC"
+  caption: "\"[Carina Nebula Complex](https://science.nasa.gov/asset/roman/carina-nebula-complex/)\" by NASA, STScI, Caltech/IPAC"
 ---
 
 # About Me

@@ -7,7 +7,7 @@ toc: true
 toc_label: Content
 toc_sticky: true
 header:
-  overlay_image: /images/kitt_peak.webp
+  overlay_image: /images/sunset_at_kitt_peak.webp
   caption: "\"[Sunset at Kitt Peak](https://noirlab.edu/public/images/iotw2237a/)\" by KPNO/NOIRLab/AURA/NSF/P. Marenfeld, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
 ---
 
