@@ -2,7 +2,7 @@
 <div class="student">
   <div class="student__photo"><img src="{{ '/images/' | append: s.photo | append: '.webp' | relative_url }}" alt="Photo of {{ s.name }}" loading="lazy"></div>
   <div class="student__body">
-    <h3 id="{{ s.name | slugify }}">{{ s.name }}</h3>
+    <h2 id="{{ s.name | slugify }}">{{ s.name }}</h2>
     {{ s.text | markdownify }}
   </div>
 </div>
