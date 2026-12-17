@@ -21,14 +21,19 @@
     width: 100%;
   }
 
-  .page__title {
+  .page__title,
+  .page__lead {
     width: fit-content;
     max-width: 100%;
     margin: 0 auto;
     padding: 0.2em 0.6em;
     text-align: center;
-    background: rgba(40, 40, 40, 0.4);
+    background: rgba(40, 40, 40, 0.6);
     border-radius: 0.3em;
+  }
+
+  .page__lead {
+    margin-top: 0.5em;
   }
 }
 
