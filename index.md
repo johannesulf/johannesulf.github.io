@@ -1,7 +1,6 @@
 ---
 layout: single
 author_profile: true
-title: "Johannes U. Lange"
 tagline: "Assistant Professor of Physics, American University"
 header:
   overlay_image: /images/carina_nebula_complex.webp
