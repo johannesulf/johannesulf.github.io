@@ -2,10 +2,10 @@
 permalink: /teaching/
 layout: single
 author_profile: true
-title: "Teaching"
-toc: true
-toc_label: Content
+toc: True
+toc_label: Contents
 toc_sticky: true
+title: "Teaching"
 header:
   overlay_image: /images/yale_2.webp
 ---

@@ -2,10 +2,10 @@
 permalink: /outreach/
 layout: single
 author_profile: true
-title: "Outreach"
 toc: True
-toc_label: Content
+toc_label: Contents
 toc_sticky: true
+title: "Outreach"
 header:
   overlay_image: /images/comet_tsuchinshan_atlas.webp
   caption: "\"[Comet C/2023 A3 (Tsuchinshan–ATLAS) Soars Above Kitt Peak](https://noirlab.edu/public/images/iotw2603a/)\" by KPNO/NOIRLab/NSF/AURA/R. Sparks, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"

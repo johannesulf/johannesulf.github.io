@@ -2,10 +2,10 @@
 permalink: /group/
 layout: single
 author_profile: true
-title: "Group"
 toc: True
-toc_label: Content
+toc_label: Contents
 toc_sticky: true
+title: "Group"
 header:
   overlay_image: /images/abell_3128.webp
   caption: "\"[Abell 3128](https://science.nasa.gov/asset/roman/abell-3128/)\" by NASA, Caltech/IPAC, STScI"
@@ -23,7 +23,7 @@ Over the course of my career, I have had the pleasure of collaborating with many
 
 I usually start by drafting a mentorship agreement with the student that lays out expectations for both of us. We also discuss what the student wants to get out of the project, so I can align it with their academic and professional goals. Next, we make sure the student has the background needed to contribute to the research. Students often work with [software]({{ '/code/' | relative_url }}) that I developed myself. During the main part of the project, we meet weekly to discuss progress. The list below shows what students in my group have worked on.
 
-I'm always looking for new students interested in projects in astrophysics and cosmology. I work with students at all stages of their academic careers, regardless of prior knowledge in physics, astronomy, or programming. If you're an American University student interested in research, please don't hesitate to reach out.
+I'm always looking for new students interested in projects in astrophysics and cosmology. I work with students at all stages of their academic careers, regardless of prior knowledge in physics, astronomy, or programming. If you're an American University student interested in research, just send me an email or stop by my office.
 
 # Current Students
 
