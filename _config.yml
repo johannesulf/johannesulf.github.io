@@ -172,3 +172,6 @@ defaults:
       comments: # true
       share: false
       related: false
+
+titles_from_headings:
+  enabled: false
