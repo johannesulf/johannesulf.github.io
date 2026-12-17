@@ -7,6 +7,8 @@
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
+$hero-box-bg: rgba(40, 40, 40, 0.45);
+
 .header-link {
   display: none;
 }
@@ -28,35 +30,26 @@
     margin: 0 auto;
     padding: 0.2em 0.6em;
     text-align: center;
-    background: rgba(40, 40, 40, 0.4);
+    background: $hero-box-bg;
+    backdrop-filter: blur(3px);
     border-radius: 0.3em;
   }
 
   .page__lead {
     margin-top: 0.5em;
   }
+
+  .page__hero-caption {
+    background: $hero-box-bg;
+    backdrop-filter: blur(3px);
+    color: rgba(255, 255, 255, 0.9);
+    opacity: 1;
+  }
 }
 
 .group-photo {
   max-width: 100%;
   height: auto;
-}
-
-.headshot {
-  width: 200px;
-  max-width: 40%;
-  height: auto;
-  margin: 1em;
-
-  &--left {
-    float: left;
-    margin-left: 0;
-  }
-
-  &--right {
-    float: right;
-    margin-right: 0;
-  }
 }
 
 .video-embed {
@@ -80,23 +73,7 @@
   color: $text-color !important;
 }
 
-.masthead__inner-wrap {
-  padding: 0.5em 1em;
-}
-
-.greedy-nav {
-  min-height: 0;
-}
-
-.page__footer {
-  margin-top: 1.5em;
-
-  footer {
-    margin-top: 0.75em;
-    padding-bottom: 0.75em;
-  }
-}
-
+/* Group page: student cards */
 .student {
   display: flex;
   gap: 1.5rem;
@@ -143,5 +120,23 @@
       flex-basis: auto;
       width: 8rem;
     }
+  }
+}
+
+/* Compact header bar and footer */
+.masthead__inner-wrap {
+  padding: 0.25em 1em;
+}
+
+.greedy-nav {
+  min-height: 0;
+}
+
+.page__footer {
+  margin-top: 1.5em;
+
+  footer {
+    margin-top: 0.75em;
+    padding-bottom: 0.75em;
   }
 }
