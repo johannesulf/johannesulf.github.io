@@ -1,5 +1,5 @@
 {% for p in site.data.code %}
-<div class="project">
+<div class="code">
   {% if p.logo %}<img class="project__logo" src="{{ p.logo | relative_url }}" alt="{{ p.name }} logo">{% endif %}
   <h2 id="{{ p.name | slugify }}">{{ p.name }}</h2>
   {% if p.tagline %}<p class="project__tagline">{{ p.tagline }}</p>{% endif %}
