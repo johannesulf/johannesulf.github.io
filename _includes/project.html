@@ -1,0 +1,15 @@
+{% for p in site.data.code %}
+<div class="project">
+  {% if p.logo %}<img class="project__logo" src="{{ p.logo | relative_url }}" alt="{{ p.name }} logo">{% endif %}
+  <h2 id="{{ p.name | slugify }}">{{ p.name }}</h2>
+  {% if p.tagline %}<p class="project__tagline">{{ p.tagline }}</p>{% endif %}
+  {{ p.text | markdownify }}
+  {% if p.install %}<p class="project__install"><code>{{ p.install }}</code></p>{% endif %}
+  {% if p.cite.text %}<p class="project__cite">If you use {{ p.name }}, please cite <a href="{{ p.cite.url }}">{{ p.cite.text }}</a>.</p>{% endif %}
+  <p>
+    <a class="btn btn--primary" href="https://github.com/{{ p.github }}"><i class="fab fa-fw fa-github"></i> GitHub</a>
+    {% if p.pypi %}<a class="btn btn--outline" href="https://pypi.org/project/{{ p.pypi }}/"><i class="fab fa-fw fa-python"></i> PyPI</a>{% endif %}
+    {% if p.docs %}<a class="btn btn--outline" href="{{ p.docs }}"><i class="fas fa-fw fa-book"></i> Docs</a>{% endif %}
+  </p>
+</div>
+{% endfor %}
