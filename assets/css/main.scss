@@ -177,3 +177,15 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
     }
   }
 }
+
+/* Centered header links with no title */
+.masthead {
+  .site-title { display: none; }
+
+  .greedy-nav .visible-links {
+    justify-content: space-between;
+
+    li:first-child a { margin-left: 0; }
+    li:last-child a { margin-right: 0; }
+  }
+}
