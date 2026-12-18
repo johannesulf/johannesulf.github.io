@@ -1,7 +1,7 @@
 {% for p in site.data.code %}
-<div class="code">
-  {% if p.logo %}<img class="project__logo" src="{{ p.logo | relative_url }}" alt="{{ p.name }} logo">{% endif %}
-  <h2 id="{{ p.name | slugify }}">{{ p.name }}</h2>
+<div class="code-card">
+  {% if p.logo %}<img class="project__logo" src="{{ p.logo | relative_url }}" alt="">{% endif %}
+  <h2 id="{{ p.name | slugify }}"{% if p.logo %} class="visually-hidden"{% endif %}>{{ p.name }}</h2>
   {% if p.tagline %}<p class="project__tagline">{{ p.tagline }}</p>{% endif %}
   {{ p.text | markdownify }}
   {% if p.install %}<p class="project__install"><code>{{ p.install }}</code></p>{% endif %}

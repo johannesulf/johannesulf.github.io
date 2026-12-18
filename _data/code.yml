@@ -12,7 +12,7 @@
   docs: https://nautilus-sampler.readthedocs.io
 
 - name: dsigma
-  logo: /images/dsigma-logo.webp
+  logo: /images/dsigma_logo.webp
   tagline:
   text: >-
     Together with Song Huang, I have developed an easy-to-use galaxy-galaxy lensing pipeline. This pipeline has been built to be computationally efficient and also universally applicable. For example, it can be used with shape catalogs from DECADE, DES, HSC, and KiDS. The documentation includes many examples of how to use dsigma to obtain galaxy-galaxy lensing measurements from publicly available shape catalogs. dsigma is an Astropy-affiliated package.
