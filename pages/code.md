@@ -1,9 +1,6 @@
 ---
 permalink: /code/
-layout: single
-author_profile: true
 title: "Code"
-toc: false
 header:
   overlay_image: /images/code.webp
 ---
