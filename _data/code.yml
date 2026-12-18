@@ -1,15 +1,12 @@
-# One entry per project, in display order.
-# Optional fields: logo (path to an image), tagline, install, cite (text + url), pypi, docs.
-# github is "owner/repo", pypi is the PyPI project name, docs is a full URL.
 - name: nautilus
-  logo: /images/nautilus-logo.webp
+  logo: /images/nautilus_logo.webp
   tagline:
   text: >-
-    I developed a new Bayesian inference sampler called nautilus. It allows the user to estimate Bayesian posteriors and evidences, similar to existing MCMC and nested sampling codes such as emcee and dynesty. This new code is designed to be substantially more efficient than existing algorithms by utilizing neural network emulators to make efficient proposals. A paper describing the underlying algorithm and demonstrating its performance has been published in [Lange (2023)](https://academic.oup.com/mnras/article/525/2/3181/7243406).
+    I developed a new Bayesian inference sampler called nautilus. It allows the user to estimate Bayesian posteriors and evidences, similar to existing MCMC and nested sampling codes such as emcee and dynesty. This new code is designed to be substantially more efficient than existing algorithms by utilizing neural network emulators to make efficient proposals.
   install: pip install nautilus-sampler
   cite:
-    text:
-    url:
+    text: Lange (2023)
+    url: https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract
   github: johannesulf/nautilus
   pypi: nautilus-sampler
   docs: https://nautilus-sampler.readthedocs.io
@@ -18,14 +15,26 @@
   logo: /images/dsigma-logo.webp
   tagline:
   text: >-
-    Together with Song Huang, I have developed an easy-to-use galaxy-galaxy lensing pipeline. This pipeline has been built to be computationally efficient and also universally applicable. For example, it can be used with shape catalogs from DECADE, DES, HSC, and KiDS. The documentation includes many examples of how to use dsigma to obtain galaxy-galaxy lensing measurements from publicly available shape catalogs. dsigma is an astropy-affiliated package.
+    Together with Song Huang, I have developed an easy-to-use galaxy-galaxy lensing pipeline. This pipeline has been built to be computationally efficient and also universally applicable. For example, it can be used with shape catalogs from DECADE, DES, HSC, and KiDS. The documentation includes many examples of how to use dsigma to obtain galaxy-galaxy lensing measurements from publicly available shape catalogs. dsigma is an Astropy-affiliated package.
   install: pip install dsigma
   cite:
-    text:
-    url:
+    text: Lange & Huang (2022)
+    url: https://scixplorer.org/abs/2022ascl.soft04006L/abstract
   github: johannesulf/dsigma
   pypi: dsigma
   docs: https://dsigma.readthedocs.io
+
+- name: TabCorr
+  tagline:
+  text: >-
+    I implemented the handy tabulation method described in [Zheng & Guo et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016MNRAS.458.4015Z/abstract) into an easy-to-use python package that works well with halotools. I also generalize the method and enable fast computation of galaxy-galaxy lensing statistics and implementation of galaxy assembly bias models. This package is ideal for HOD fitting and I have used it in many publications.
+  install: pip install tabcorr
+  cite:
+    text: Lange et al. (2019)
+    url: https://scixplorer.org/abs/2019MNRAS.490.1870L/abstract
+  github: johannesulf/TabCorr
+  pypi: tabcorr
+  docs: https://tabcorr.readthedocs.io
 
 - name: halotools
   tagline:
@@ -38,15 +47,3 @@
   github: astropy/halotools
   pypi: halotools
   docs: https://halotools.readthedocs.io
-
-- name: TabCorr
-  tagline:
-  text: >-
-    I implemented the handy tabulation method described in [Zheng & Guo et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016MNRAS.458.4015Z/abstract) into an easy-to-use python package that works well with halotools. I also generalize the method and enable fast computation of galaxy-galaxy lensing statistics and implementation of galaxy assembly bias models. This package is ideal for HOD fitting and I have used it in many publications.
-  install: pip install tabcorr
-  cite:
-    text:
-    url:
-  github: johannesulf/TabCorr
-  pypi: tabcorr
-  docs: https://tabcorr.readthedocs.io
