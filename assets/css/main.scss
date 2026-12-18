@@ -180,7 +180,13 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
 
 /* Centered header links with no title */
 .masthead {
-  .site-title { display: none; }
+  .site-title {
+    width: 0;
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    visibility: hidden;
+  }
 
   .greedy-nav .visible-links {
     justify-content: space-between;
