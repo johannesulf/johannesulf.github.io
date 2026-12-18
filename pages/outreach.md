@@ -1,10 +1,5 @@
 ---
 permalink: /outreach/
-layout: single
-author_profile: true
-toc: True
-toc_label: Contents
-toc_sticky: true
 title: "Outreach"
 header:
   overlay_image: /images/comet_tsuchinshan_atlas.webp

@@ -1,10 +1,5 @@
 ---
 permalink: /research/
-layout: single
-author_profile: true
-toc: True
-toc_label: Contents
-toc_sticky: true
 title: "Research"
 header:
   overlay_image: /images/sunset_at_kitt_peak.webp

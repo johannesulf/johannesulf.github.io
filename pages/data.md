@@ -1,10 +1,5 @@
 ---
 permalink: /data/
-layout: single
-author_profile: true
-toc: True
-toc_label: Contents
-toc_sticky: true
 title: "Data"
 header:
   overlay_image: /images/som.webp

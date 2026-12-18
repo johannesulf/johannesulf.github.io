@@ -1,9 +1,4 @@
 ---
-layout: single
-author_profile: true
-toc: True
-toc_label: Contents
-toc_sticky: true
 tagline: "Assistant Professor of Physics, American University"
 header:
   overlay_image: /images/carina_nebula_complex.webp

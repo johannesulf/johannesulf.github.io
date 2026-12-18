@@ -161,17 +161,15 @@ compress_html:
 
 # Defaults
 defaults:
-  # _posts
   - scope:
       path: ""
-      type: posts
+      type: pages
     values:
       layout: single
       author_profile: true
-      read_time: false
-      comments: # true
-      share: false
-      related: false
+      toc: true
+      toc_label: Contents
+      toc_sticky: true
 
 titles_from_headings:
   enabled: false

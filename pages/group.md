@@ -1,10 +1,5 @@
 ---
 permalink: /group/
-layout: single
-author_profile: true
-toc: True
-toc_label: Contents
-toc_sticky: true
 title: "Group"
 header:
   overlay_image: /images/abell_3128.webp
