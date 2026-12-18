@@ -11,9 +11,15 @@ header:
   caption: "\"[Carina Nebula Complex](https://science.nasa.gov/asset/roman/carina-nebula-complex/)\" by NASA, STScI, Caltech/IPAC"
 ---
 
+# Introduction
+
 Hello! I'm an astrophysicist who analyzes large astronomical data sets to explore dark matter, dark energy, galaxies, and gravity. Check out my [research]({{ '/research/' | relative_url }}) page to learn more about my work on cosmological simulations, gravitational lensing, machine learning, and more. Beyond research, I'm passionate about [teaching]({{ '/teaching/' | relative_url }}), [public outreach]({{ '/outreach/' | relative_url }}), and writing open-source [software]({{ '/code/' | relative_url }}).
 
 If you're a student interested in astronomy research, have a look at my [group page]({{ '/group/' | relative_url }}) to see what other students have explored with me and how you can join.
+
+# News and Milestones
+
+{% include news.html %}
 
 # About Me
 
