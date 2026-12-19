@@ -207,6 +207,7 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   > :last-child { margin-bottom: 0; }
 
   &__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5em 1em; margin-bottom: 0.75em; }
+  &__head > div { flex: 1 1 14em; }
   h2 { margin: 0; padding: 0; border: 0; }
   &__tagline { margin: 0.1em 0 0; font-size: $type-size-5; opacity: 0.65; }
   &__logo { max-width: 100%; max-height: 4rem; width: auto; height: auto; margin-left: auto; border-radius: $border-radius; }

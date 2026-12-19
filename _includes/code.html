@@ -7,7 +7,6 @@
     </div>
     {% if p.logo %}<img class="code-card__logo" src="{{ p.logo | relative_url }}" alt="">{% endif %}
   </div>
-  {% if p.tagline %}<p class="code-card__tagline">{{ p.tagline }}</p>{% endif %}
   {{ p.text | markdownify }}
   {% if p.install %}<p class="code-card__install"><code>{{ p.install }}</code></p>{% endif %}
   {% if p.cite.text %}<p class="code-card__cite">If you use {{ p.name }}, please cite <a href="{{ p.cite.url }}">{{ p.cite.text }}</a>.</p>{% endif %}
