@@ -200,14 +200,16 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
 
 .code-card {
   margin: 1.5em 0;
-  padding: 0.25em 1.25em 0.75em;
+  padding: 1.25em;
   border: 1px solid $border-color;
   border-radius: $border-radius;
 
-  &__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5em 1em; margin: 0.75em 0 0.5em; }
+  > :last-child { margin-bottom: 0; }
+
+  &__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5em 1em; margin-bottom: 0.75em; }
   h2 { margin: 0; padding: 0; border: 0; }
+  &__tagline { margin: 0.1em 0 0; font-size: $type-size-5; opacity: 0.65; }
   &__logo { max-width: 100%; max-height: 4rem; width: auto; height: auto; margin-left: auto; border-radius: $border-radius; }
-  &__tagline { margin: 0 0 0.9em; font-size: $type-size-5; opacity: 0.65; }
   &__install { display: inline-block; margin: 0 0 0.6em; padding: 0.3em 0.7em; background: $code-background-color; border-radius: $border-radius; }
   &__cite { margin: 0 0 1em; font-size: $type-size-6; opacity: 0.75; }
   .btn { margin-bottom: 0; }

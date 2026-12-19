@@ -1,7 +1,10 @@
 {% for p in site.data.code %}
 <div class="code-card">
   <div class="code-card__head">
-    <h2 id="{{ p.name | slugify }}">{{ p.name }}</h2>
+    <div>
+      <h2 id="{{ p.name | slugify }}">{{ p.name }}</h2>
+      {% if p.tagline %}<p class="code-card__tagline">{{ p.tagline }}</p>{% endif %}
+    </div>
     {% if p.logo %}<img class="code-card__logo" src="{{ p.logo | relative_url }}" alt="">{% endif %}
   </div>
   {% if p.tagline %}<p class="code-card__tagline">{{ p.tagline }}</p>{% endif %}
