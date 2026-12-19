@@ -27,7 +27,7 @@
 - name: TabCorr
   tagline: Fast and Efficient Correlation Functions
   text: >-
-    TabCorr is an easy-to-use Python package, built to work with halotools, that implements the tabulation method of [Zheng & Guo (2016)](https://scixplorer.org/abs/2016MNRAS.458.4015Z/abstract). I generalized the method to galaxy-galaxy lensing and galaxy assembly bias and released the code [Lange et al. 2019a](https://scixplorer.org/abs/2019MNRAS.488.5771L/abstract). It is designed for fast MCMC fits of the galaxy-halo connection, and I have used it in many of my own publications.
+    TabCorr is an easy-to-use Python package, built to work with halotools, that implements the tabulation method of [Zheng & Guo (2016)](https://scixplorer.org/abs/2016MNRAS.458.4015Z/abstract). I generalized the method to galaxy-galaxy lensing and galaxy assembly bias and released the code [Lange et al. (2019a)](https://scixplorer.org/abs/2019MNRAS.488.5771L/abstract). It is designed for fast MCMC fits of the galaxy-halo connection, and I have used it in many of my own publications.
   install: pip install tabcorr
   cite:
     text: Lange et al. (2019b)
