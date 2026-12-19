@@ -198,7 +198,6 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   }
 }
 
-// code cards
 .code-card {
   margin: 1.5em 0;
   padding: 0.25em 1.25em 0.75em;
@@ -209,7 +208,7 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   &__tagline { margin: 0 0 0.9em; font-size: $type-size-5; opacity: 0.65; }
   &__install { display: inline-block; margin: 0 0 0.6em; padding: 0.3em 0.7em; background: $code-background-color; border-radius: $border-radius; }
   &__cite { margin: 0 0 1em; font-size: $type-size-6; opacity: 0.75; }
-  &__logo { display: block; max-width: 100%; max-height: 4.5rem; width: auto; height: auto; margin: 1rem 0 0.5rem; border-radius: $border-radius; }
+  &__logo { display: block; max-width: 100%; max-height: 4.5rem; width: auto; height: auto; margin: 1em 0 0.75em; border-radius: $border-radius; }
   .btn { margin-bottom: 0; }
   .btn--outline { background: transparent; border: 1px solid $primary-color; color: $primary-color; }
 }
