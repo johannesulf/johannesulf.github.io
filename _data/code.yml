@@ -2,7 +2,7 @@
   logo: /images/nautilus_logo.webp
   tagline: High-Efficiency Bayesian Nested Sampling
   text: >-
-    I developed nautilus, a Bayesian inference sampler that estimates posteriors and evidences, like MCMC and nested sampling codes such as emcee and dynesty. It uses neural networks to build efficient proposal distributions, which in my benchmarks often makes it more than an order of magnitude more efficient than existing samplers. The paper describing the algorithm, [Lange 2023](https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract), has been cited more than 200 times.
+    I developed nautilus, a Bayesian inference sampler that estimates posteriors and evidences, like MCMC and nested sampling codes such as emcee and dynesty. It uses neural networks to build efficient proposal distributions, which in my benchmarks often makes it more than an order of magnitude more efficient than existing samplers. The paper describing the algorithm, [Lange (2023)](https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract), has been cited more than 200 times.
   install: pip install nautilus-sampler
   cite:
     text: Lange (2023)
