@@ -25,7 +25,7 @@
   docs: https://dsigma.readthedocs.io
 
 - name: TabCorr
-  tagline:
+  tagline: Fast and Efficient Correlation Functions
   text: >-
     I implemented the handy tabulation method described in [Zheng & Guo et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016MNRAS.458.4015Z/abstract) into an easy-to-use python package that works well with halotools. I also generalize the method and enable fast computation of galaxy-galaxy lensing statistics and implementation of galaxy assembly bias models. This package is ideal for HOD fitting and I have used it in many publications.
   install: pip install tabcorr
@@ -37,13 +37,13 @@
   docs: https://tabcorr.readthedocs.io
 
 - name: halotools
-  tagline:
+  tagline: Forward Modeling of Large-scale Structure
   text: >-
     I am contributing to the halotools project, a python package for analyzing large-scale structure and empirical galaxy models using N-body simulations. For example, I implemented empirical CLF models and help develop the redshift-space clustering and galaxy-galaxy lensing routines. Halotools is an astropy affiliated package.
   install: pip install halotools
   cite:
-    text:
-    url:
+    text: Hearin et al. (2017)
+    url: https://scixplorer.org/abs/2017AJ....154..190H/abstract
   github: astropy/halotools
   pypi: halotools
   docs: https://halotools.readthedocs.io
