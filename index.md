@@ -8,7 +8,7 @@ header:
 
 # Introduction
 
-Hello! I'm an astrophysicist who analyzes large astronomical data sets to explore dark matter, dark energy, galaxies, and gravity. Check out my [research]({{ '/research/' | relative_url }}) page to learn more about my work on cosmological simulations, gravitational lensing, machine learning, and more. Beyond research, I'm passionate about [teaching]({{ '/teaching/' | relative_url }}), [public outreach]({{ '/outreach/' | relative_url }}), and writing open-source [software]({{ '/code/' | relative_url }}).
+Hello! I'm an astrophysicist who analyzes large astronomical datasets to explore dark matter, dark energy, galaxies, and gravity. My work involves modeling the relationship between galaxies and dark matter, measuring gravitational lensing by large-scale structure, and developing and applying methods for astrostatistics. I'm a member of the Dark Energy Spectroscopic Instrument (DESI) collaboration and the Roman Science Collaboration. Check out my [research]({{ '/research/' | relative_url }}) page to learn more. Beyond research, I'm passionate about [teaching]({{ '/teaching/' | relative_url }}), [public outreach]({{ '/outreach/' | relative_url }}), and writing open-source [software]({{ '/code/' | relative_url }}) for the astronomy community.
 
 If you're a student interested in astronomy research, have a look at my [group page]({{ '/group/' | relative_url }}) to see what other students have explored with me and how you can join.
 
