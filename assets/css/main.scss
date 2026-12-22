@@ -216,3 +216,5 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   .btn { margin-bottom: 0; }
   .btn--outline { background: transparent; border: 1px solid $primary-color; color: $primary-color; }
 }
+
+.sidebar.sticky { top: 1em; }
