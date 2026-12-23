@@ -17,6 +17,11 @@ Most of my research projects touch on one, two, or all three of the following th
 
 # Galaxies and Dark Matter
 
+<img src="{{ '/images/illustris.webp' | relative_url }}" alt="Illustris Simulation">
+<p><small>
+  Image credit: <a href="https://www.illustris-project.org/media/">Illustris Collaboration</a>
+</small></p>
+
 In the standard model of cosmology, dark matter halos, structures of dark matter, are the seeds around which gas condenses to form stars and galaxies. While the distribution of dark matter is an important ingredient in cosmology, the relationship between dark matter and galaxies, the galaxy-halo connection, is critical to our understanding of galaxy formation and evolution. My work concentrates on non-linear scales, where gravity has made the matter distribution highly complex and questions about cosmology and the galaxy-halo connection are closely connected. These scales are challenging to interpret: they must be modeled with simulations, and significant uncertainties remain regarding how galaxies form and evolve. At the same time, they are expected to give the strongest constraints on cosmological parameters.
 
 ### Key Papers
@@ -28,7 +33,7 @@ In the standard model of cosmology, dark matter halos, structures of dark matter
 
 # Gravitational Lensing
 
-<img src="{{ '/images/webbs_first_deep_field.webp' | relative_url }}" alt="Webb's First Deep Field" class="full-with-image">
+<img src="{{ '/images/webbs_first_deep_field.webp' | relative_url }}" alt="Webb's First Deep Field">
 
 Gravitational lensing, the deflection of light by gravity, distorts the apparent images of galaxies. Lensing by large-scale structure has become a major probe of galaxy formation and cosmology. Much of my work focuses on measuring and interpreting gravitational lensing, especially galaxy-galaxy lensing: the lensing of background galaxies by the dark matter surrounding foreground galaxies. I use data from leading lensing surveys such as the Dark Energy Survey (DES), the Kilo-Degree Survey (KiDS), the Hyper Suprime-Cam (HSC) survey, and in the near future, I will also use data from the Nancy Grace Roman Space Telescope and the Vera C. Rubin Observatory.
 
