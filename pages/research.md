@@ -50,12 +50,12 @@ Gravitational lensing, the deflection of light by gravity, distorts the apparent
 
 # Machine Learning and Astrostatistics
 
+<img src="{{ '/images/machine_learning.webp' | relative_url }}" alt="Machine Learning">
+
 Machine learning became indispensable for astrophysics well before the advent of large language models. In my work, I continuously develop new methods to solve hard statistical problems.
 
 ### Key Papers
 {:.no_toc}
-
-<img src="{{ '/images/machine_learning.webp' | relative_url }}" alt="Machine Learning">
 
 * [Lange et al. (2019b)](https://scixplorer.org/abs/2019MNRAS.490.1870L/abstract), *Cosmological Evidence Modelling: a new simulation-based approach to constrain cosmology on non-linear scales*: In this paper, we present a new method to constrain cosmology using the distribution of galaxies on non-linear scales. Many of my recent works employ this method.
 * [Lange (2023)](https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract), *NAUTILUS: boosting Bayesian importance nested sampling with deep learning*: Sampling Bayesian posterior distributions is a ubiquitous problem in astrophysics and cosmology. In this work, I introduce a new algorithm, based on nested sampling and importance sampling, that samples Bayesian posteriors with few model evaluations. The corresponding code, nautilus, has been used in more than 200 works to date.
