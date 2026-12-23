@@ -30,7 +30,7 @@ In the standard model of cosmology, dark matter halos, structures of dark matter
 
 # Gravitational Lensing
 
-<img src="{{ '/images/webbs_first_deep_field.webp' | relative_url }}" alt="Webb's First Deep Field">
+{% include figure image_path="/images/webbs_first_deep_field.webp" alt="Webb's First Deep Field" %}
 
 Gravitational lensing, the deflection of light by gravity, distorts the apparent images of galaxies. Lensing by large-scale structure has become a major probe of galaxy formation and cosmology. Much of my work focuses on measuring and interpreting gravitational lensing, especially galaxy-galaxy lensing: the lensing of background galaxies by the dark matter surrounding foreground galaxies. I use data from leading lensing surveys such as the Dark Energy Survey (DES), the Kilo-Degree Survey (KiDS), the Hyper Suprime-Cam (HSC) survey, and in the near future, I will also use data from the Nancy Grace Roman Space Telescope and the Vera C. Rubin Observatory.
 
@@ -43,7 +43,7 @@ Gravitational lensing, the deflection of light by gravity, distorts the apparent
 
 # Machine Learning and Astrostatistics
 
-<img src="{{ '/images/machine_learning.webp' | relative_url }}" alt="Machine Learning">
+{% include figure image_path="/images/machine_learning.webp" alt="Machine Learning" %}
 
 Machine learning became indispensable for astrophysics well before the advent of large language models. In my work, I continuously develop new methods to solve hard statistical problems.
 
