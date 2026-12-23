@@ -17,10 +17,14 @@ Most of my research projects touch on one, two, or all three of the following th
 
 # Galaxies and Dark Matter
 
-<img src="{{ '/images/illustris.webp' | relative_url }}" alt="Illustris Simulation">
-<p><small>
-  Image credit: <a href="https://www.illustris-project.org/media/">Illustris Collaboration</a>
-</small></p>
+<figure>
+  <img src="{{ '/images/illustris.webp' | relative_url }}" alt="Illustris Simulation">
+  <figcaption>
+    <small>
+      Image credit: <a href="https://www.illustris-project.org/media/">Illustris Collaboration</a>
+    </small>
+  </figcaption>
+</figure>
 
 In the standard model of cosmology, dark matter halos, structures of dark matter, are the seeds around which gas condenses to form stars and galaxies. While the distribution of dark matter is an important ingredient in cosmology, the relationship between dark matter and galaxies, the galaxy-halo connection, is critical to our understanding of galaxy formation and evolution. My work concentrates on non-linear scales, where gravity has made the matter distribution highly complex and questions about cosmology and the galaxy-halo connection are closely connected. These scales are challenging to interpret: they must be modeled with simulations, and significant uncertainties remain regarding how galaxies form and evolve. At the same time, they are expected to give the strongest constraints on cosmological parameters.
 
@@ -50,6 +54,8 @@ Machine learning became indispensable for astrophysics well before the advent of
 
 ### Key Papers
 {:.no_toc}
+
+<img src="{{ '/images/machine_learning.webp' | relative_url }}" alt="Machine Learning">
 
 * [Lange et al. (2019b)](https://scixplorer.org/abs/2019MNRAS.490.1870L/abstract), *Cosmological Evidence Modelling: a new simulation-based approach to constrain cosmology on non-linear scales*: In this paper, we present a new method to constrain cosmology using the distribution of galaxies on non-linear scales. Many of my recent works employ this method.
 * [Lange (2023)](https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract), *NAUTILUS: boosting Bayesian importance nested sampling with deep learning*: Sampling Bayesian posterior distributions is a ubiquitous problem in astrophysics and cosmology. In this work, I introduce a new algorithm, based on nested sampling and importance sampling, that samples Bayesian posteriors with few model evaluations. The corresponding code, nautilus, has been used in more than 200 works to date.
