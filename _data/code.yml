@@ -2,7 +2,7 @@
   logo: /images/nautilus_logo.webp
   tagline: High-Efficiency Bayesian Nested Sampling
   text: >-
-    I developed nautilus, a Bayesian inference sampler that estimates posteriors and evidences, like MCMC and nested sampling codes such as emcee and dynesty. It uses neural networks to build efficient proposal distributions, which in my benchmarks often makes it more than an order of magnitude more efficient than existing samplers. The paper describing the algorithm, [Lange (2023)](https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract), has been cited more than 200 times.
+    I developed nautilus, a Bayesian inference sampler that estimates posteriors and evidences, like MCMC and nested sampling codes such as emcee and dynesty. It uses neural networks to build efficient proposal distributions. In my benchmarks, this often makes it more than an order of magnitude more efficient than existing samplers. The paper describing the algorithm, [Lange (2023)](https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract), has been cited more than 200 times.
   install: pip install nautilus-sampler
   cite:
     text: Lange (2023)
@@ -15,7 +15,7 @@
   logo: /images/dsigma_logo.webp
   tagline: User-Friendly Galaxy-Galaxy Lensing Package
   text: >-
-    Together with Song Huang and Alexie Leauthaud, I developed dsigma, a fast and easy-to-use galaxy-galaxy lensing packages. It works with lensing catalogs from DECADE, DES, HSC, KiDS and other surveys, and the documentation includes worked examples for each. dsigma has been peer reviewed by pyOpenSci, is an astropy-affiliated package, and has been used in many papers by other groups.
+    Together with Song Huang and Alexie Leauthaud, I developed dsigma, a fast galaxy-galaxy lensing package. It works with lensing catalogs from DECADE, DES, HSC, KiDS, and other surveys, and its documentation includes worked examples for each. dsigma has been peer reviewed by pyOpenSci, is an astropy-affiliated package, and has been used in many papers by other groups.
   install: pip install dsigma
   cite:
     text: Lange & Huang (2022)
@@ -25,9 +25,9 @@
   docs: https://dsigma.readthedocs.io
 
 - name: TabCorr
-  tagline: Fast and Efficient Correlation Functions
+  tagline: Fast Correlation Functions
   text: >-
-    TabCorr is an easy-to-use Python package, built to work with halotools, that implements the tabulation method of [Zheng & Guo (2016)](https://scixplorer.org/abs/2016MNRAS.458.4015Z/abstract). I generalized the method to galaxy-galaxy lensing and galaxy assembly bias and released the code [Lange et al. (2019a)](https://scixplorer.org/abs/2019MNRAS.488.5771L/abstract). It is designed for fast MCMC fits of the galaxy-halo connection, and I have used it in many of my own publications.
+    TabCorr is an easy-to-use Python package, built to work with halotools, that implements the tabulation method of [Zheng & Guo (2016)](https://scixplorer.org/abs/2016MNRAS.458.4015Z/abstract). I generalized the method to galaxy-galaxy lensing and galaxy assembly bias ([Lange et al. 2019a](https://scixplorer.org/abs/2019MNRAS.488.5771L/abstract)) and released the code ([Lange et al. 2019b](https://scixplorer.org/abs/2019MNRAS.490.1870L/abstract)). It is designed for fast MCMC fits of the galaxy-halo connection, and I have used it in many of my own publications.
   install: pip install tabcorr
   cite:
     text: Lange et al. (2019b)
@@ -37,9 +37,9 @@
   docs: https://tabcorr.readthedocs.io
 
 - name: halotools
-  tagline: Forward Modeling of Large-scale Structure
+  tagline: Forward Modeling of Large-Scale Structure
   text: >-
-    I contribute to halotools, a Python package for building and testing galaxy-halo connection models and analyzing N-body simulations. I implemented empirical CLF models and help develop the redshift-space clustering and galaxy-galaxy lensing routines. halotools is an astropy-affiliated package.
+    I contribute to halotools, an astropy-affiliated Python package for building and testing galaxy-halo connection models and analyzing N-body simulations. I implemented its empirical conditional luminosity function (CLF) models and help develop its redshift-space clustering and galaxy-galaxy lensing routines.
   install: conda install -c conda-forge halotools
   cite:
     text: Hearin et al. (2017)

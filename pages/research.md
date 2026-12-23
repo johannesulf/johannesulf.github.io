@@ -17,7 +17,7 @@ Most of my research projects touch on one, two, or all three of the following th
 
 # Galaxies and Dark Matter
 
-{% include figure image_path="/images/illustris.webp" alt="Illustris Simulation" caption="Image credit: [Illustris Collaboration](ttps://www.illustris-project.org/media/)" %}
+{% include figure image_path="/images/illustris.webp" alt="Illustris Simulation" caption="Image Credit: [Illustris Collaboration](ttps://www.illustris-project.org/media/)" %}
 
 In the standard model of cosmology, dark matter halos, structures of dark matter, are the seeds around which gas condenses to form stars and galaxies. While the distribution of dark matter is an important ingredient in cosmology, the relationship between dark matter and galaxies, the galaxy-halo connection, is critical to our understanding of galaxy formation and evolution. My work concentrates on non-linear scales, where gravity has made the matter distribution highly complex and questions about cosmology and the galaxy-halo connection are closely connected. These scales are challenging to interpret: they must be modeled with simulations, and significant uncertainties remain regarding how galaxies form and evolve. At the same time, they are expected to give the strongest constraints on cosmological parameters.
 
