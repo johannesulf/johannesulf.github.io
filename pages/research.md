@@ -20,7 +20,7 @@ In the standard cosmology model, structures of dark matter, so-called dark matte
 
 # Gravitational Lensing
 
-<img src="{{ '/images/webb's_first_deep_field.webp' | relative_url }}" alt="Group photo" class="group-photo">
+<img src="{{ '/images/webbs_first_deep_field.webp' | relative_url }}" alt="Webb's First Deep Field" class="full-with-image">
 
 Gravitational lensing, the deflection of light by gravity, causes distortions in the apparent images of galaxies. Gravitational lensing by large-scale structure has become a major probe of galaxy formation and cosmology. Much of my work focuses on measuring and interpreting gravitational lensing, especially the lensing of background galaxies by the dark matter surrounding foreground galaxies, an effect called galaxy-galaxy lensing. In my work, I employ gravitational lensing data from leading lensing surveys such as the Dark Energy Survey (DES) and the Kilo-Degree Survey (KiDS). In the near future, my work will employ data from the Nancy Grace Roman Space Telescope and the Vera C. Rubin Observatory.
 

@@ -6,7 +6,7 @@ header:
   caption: "\"[Abell 3128](https://science.nasa.gov/asset/roman/abell-3128/)\" by NASA, Caltech/IPAC, STScI"
 ---
 
-<img src="{{ '/images/group.webp' | relative_url }}" alt="Group photo" class="group-photo">
+<img src="{{ '/images/group.webp' | relative_url }}" alt="Group photo" class="full-with-image">
 
 # Overview
 
