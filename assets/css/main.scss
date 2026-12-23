@@ -213,3 +213,26 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
 }
 
 .sidebar.sticky { top: 1em; }
+
+figure {
+  position: relative;
+
+  img { margin-bottom: 0; }
+
+  figcaption {
+    position: absolute;
+    right: 0.75em;
+    bottom: 0.75em;
+    max-width: calc(100% - 1.5em);
+    margin: 0;
+    padding: 0.15em 0.6em;
+    font-size: $type-size-7;
+    text-align: right;
+    color: rgba(255, 255, 255, 0.9);
+    background: $hero-box-bg;
+    backdrop-filter: blur(3px);
+    border-radius: $border-radius;
+
+    a { color: inherit; text-decoration: underline; }
+  }
+}
