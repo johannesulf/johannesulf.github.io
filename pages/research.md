@@ -6,7 +6,14 @@ header:
   caption: "\"[Sunset at Kitt Peak](https://noirlab.edu/public/images/iotw2237a/)\" by KPNO/NOIRLab/AURA/NSF/P. Marenfeld, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
 ---
 
-I'm an observational cosmologist with a broad range of research interest. Most of my research projects touch on one, two, or even all three of the following major themes.
+I'm an astrophysicist interested in galaxies, cosmology, and machine learning. My work focuses on analyzing large astronomical data sets to extract fundamental insights into our Universe. I work with data from the Dark Energy Spectroscopic Instrument (DESI), the Nancy Grace Roman Space Telescope, the Vera Rubin Observatory, and other large astronomy surveys. The following broad questions drive my research.
+
+* What are the properties of dark energy and dark matter? Are they correctly predicted by the standard model of cosmology?
+* Does general relativity hold on cosmological scales? Does it correctly predict the observed cosmic gravitational lensing as well as the dynamics of galaxies?
+* What is the relationship between galaxies and dark matter halos, the so-called galaxy-halo connection? Do current models of galaxy formation correctly predict this relation?
+* What are ideal methods to extract information from large astronomical data sets in an unbiased and maximally informative way?
+
+Most of my research projects touch on one, two, or even all three of the following major themes.
 
 # Galaxies and Dark Matter
 
