@@ -12,7 +12,8 @@ I'm an observational cosmologist with a broad range of research interest. Most o
 
 In the standard cosmology model, structures of dark matter, so-called dark matter halos, constitute the seeds for gas to condense and form stars and galaxies. Whereas the distribution of dark matter is an important ingredient in cosmology, the relationship between dark matter and galaxies, the galaxy-halo connection, is critical to our understanding of galaxy formation and evolution. My work in particular concentrates on the analysis of non-linear scales where gravity made the matter distribution highly complex and questions about cosmology and the galaxy-halo connection are closely connected. Interpreting these scales is particularly challenging due to the need to model them with simulations and significant uncertainties regarding how galaxies form and evolve. At the same time, these scales are expected to give the strongest constraints on cosmological parameters.
 
-### Key Works {:.no_toc}
+### Key Works
+{:.no_toc}
 
 * [Lange et al. (2022)](https://scixplorer.org/abs/2022MNRAS.509.1779L/abstract), *Five per cent measurements of the growth rate from simulation-based modelling of redshift-space clustering in BOSS LOWZ*: In this work, we present constraints on cosmology using non-linear galaxy redshift-space clustering. The constraints are roughly twice as stringent than comparable conventional studies on larger linear and quasi-linear scales.
 * [Lange et al. (2023)](https://scixplorer.org/abs/2023MNRAS.520.5373L/abstract), *Constraints on S<sub>8</sub> from a full-scale and full-shape analysis of redshift-space clustering and galaxy-galaxy lensing in BOSS*: This paper provides stringent constraints on cosmic structure growth from the combination of non-linear galaxy redshift-space clustering and galaxy-galaxy lensing. Our work has important implications for the S<sub>8</sub>-tension, an apparent mis-match in the structure growth amplitude between the Cosmic Microwave Background (CMB) and low-redshift galaxy data.
@@ -24,7 +25,8 @@ In the standard cosmology model, structures of dark matter, so-called dark matte
 
 Gravitational lensing, the deflection of light by gravity, causes distortions in the apparent images of galaxies. Gravitational lensing by large-scale structure has become a major probe of galaxy formation and cosmology. Much of my work focuses on measuring and interpreting gravitational lensing, especially the lensing of background galaxies by the dark matter surrounding foreground galaxies, an effect called galaxy-galaxy lensing. In my work, I employ gravitational lensing data from leading lensing surveys such as the Dark Energy Survey (DES) and the Kilo-Degree Survey (KiDS). In the near future, my work will employ data from the Nancy Grace Roman Space Telescope and the Vera C. Rubin Observatory.
 
-### Key Works {:.no_toc}
+### Key Works
+{:.no_toc}
 
 * [Lange et al. (2019a)](https://scixplorer.org/abs/2019MNRAS.488.5771L/abstract), *New perspectives on the BOSS small-scale lensing discrepancy for the Planck ΛCDM cosmology*: This paper provides an important contribution to the so-called lensing-is-low problem, a mismatch in the predicted and measured galaxy-galaxy lensing amplitude. We propose that solving this tension may equire a combination of assembly bias, baryonic feedback, and, potentially, a shift towards lower values of S<sub>8</sub> compared to the values preferred by the CMB.
 * [Lange et al. (2026a)](https://scixplorer.org/abs/2026ApJ...998..263L/abstract), *A Unified Photometric Redshift Calibration for Weak Lensing Surveys Using the Dark Energy Spectroscopic Instrument*: Here, I present a new method to calibrate the redshift of galaxies in lensing surveys using neural networks and importance sampling. I also present the first unified analysis of galaxy redshift for leading lensing surveys using new data from the Dark Energy Spectroscopic Instrument (DESI).
@@ -34,7 +36,8 @@ Gravitational lensing, the deflection of light by gravity, causes distortions in
 
 Machine learning has become indispensible for astrophysics well before the advent of large-language models. In my work, I continously develop new methods to solve hard statistical problems.
 
-### Key Works {:.no_toc}
+### Key Works
+{:.no_toc}
 
 * [Lange (2023)](https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract), *NAUTILUS: boosting Bayesian importance nested sampling with deep learning*: Sampling Bayesian posterior distributions is a ubiqitous problem in astrophysics and cosmology. In this work, I introduce a new algorithm based on nested sampling and importance sampling, to sample Bayesian posterior with few model evaluations. The corresponding code, nautilus, has been been used in more than 200 works to date.
 * [Doytcheva, Ferou, & Lange (2024)](https://scixplorer.org/abs/2024ApJ...977..184D/abstract), *High-precision Galaxy Clustering Predictions from Small-volume Hydrodynamical Simulations via Control Variates*: Cosmological simulations that include all relevant astrophysical effects are extremely computationally demanding. Together with my undergraduate research students Alex and Filomela, we show that we can make high-precision predictions for full-physics simulations using gravity-only simulations, machine learning, and a statistical technique called control variates.
