@@ -6,20 +6,23 @@
 #   zenodo:   ... or a Zenodo DOI such as 10.5281/zenodo.1234567 (or a full URL).
 #             Use one of the two; if both are given, only the download is shown.
 - title: Lange et al. (2026)
+  paper: https://scixplorer.org/abs/2026ApJ...998..263L/abstract
   text: >-
-    The zenodo entry for this publication includes the full estimated redshift distributions for the Dark Energy Survey (DES) Y3, the Kilo-Degree Survey (KiDS) KiDS-1000, and Hyper Suprime-Cam Y1 weak lensing catalogs.
+    The Zenodo record for this publication includes the full redshift distribution estimates for the Dark Energy Survey (DES) Y3, Kilo-Degree Survey (KiDS) 1000, and Hyper Suprime-Cam (HSC) Y1 weak lensing catalogs.
   zenodo: https://zenodo.org/records/15164171
+
 - title: TabCorr Database
   text: >-
-    The TabCorr database includes correlation functions from hundreds of snapshots of the Aemulus Alpha and AbacusSummit simulations. Together with [TabCorr](/code/#tabcorr), you can use them to make high-precision, simulation-based predictions for galaxy clustering and lensing across a range of cosmological models.
+    The TabCorr database includes correlation functions from hundreds of snapshots of the Aemulus Alpha and AbacusSummit simulations. Together with [TabCorr](/code/#tabcorr), it lets you make high-precision, simulation-based predictions for galaxy clustering and lensing across a range of cosmological models.
   zenodo: https://zenodo.org/records/15588541
+
 - title: Lange et al. (2023)
   paper: https://scixplorer.org/abs/2023MNRAS.520.5373L/abstract
   text: >-
-    The downloadable data includes all clustering and lensing measurements as well as the maximum likelihoods and Bayesian evidences for all combinations of data and simulations.
+    The downloadable data includes all clustering and lensing measurements, as well as the maximum likelihoods and Bayesian evidences for all combinations of data and simulations.
   download: /download/data_2301.08692.zip
 
-- title: Lange et al. (2020)
+- title: Lange et al. (2021)
   paper: https://scixplorer.org/abs/2021MNRAS.502.2074L/abstract
   text: >-
     The downloadable data includes all clustering and lensing measurements, covariances, and posteriors of the galaxy-halo connection models for each of the three stellar mass bins.
