@@ -12,7 +12,7 @@
   {% if p.cite.text %}<p class="code-card__cite">If you use {{ p.name }}, please cite <a href="{{ p.cite.url }}">{{ p.cite.text }}</a>.</p>{% endif %}
   <p>
     <a class="btn btn--primary" href="https://github.com/{{ p.github }}"><i class="fab fa-fw fa-github"></i> GitHub</a>
-    {% if p.pypi %}<a class="btn btn--outline" href="https://pypi.org/code-card/{{ p.pypi }}/"><i class="fab fa-fw fa-python"></i> PyPI</a>{% endif %}
+    {% if p.pypi %}<a class="btn btn--outline" href="https://pypi.org/project/{{ p.pypi }}/"><i class="fab fa-fw fa-python"></i> PyPI</a>{% endif %}
     {% if p.docs %}<a class="btn btn--outline" href="{{ p.docs }}"><i class="fas fa-fw fa-book"></i> Docs</a>{% endif %}
   </p>
 </div>
