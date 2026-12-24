@@ -7,7 +7,7 @@
 #             Use one of the two; if both are given, only the download is shown.
 - title: TabCorr Database
   text: >-
-    The TabCorr database includes correlation functions from hundreds of snapshots of the Aemulus Alpha and AbacusSummit simulations. Together with [TabCorr]({{ '/code/#tabcorr' | relative_url }}), you can use them to make high-precision, simulation-based predictions for galaxy clustering and lensing across a range of cosmological models.
+    The TabCorr database includes correlation functions from hundreds of snapshots of the Aemulus Alpha and AbacusSummit simulations. Together with [TabCorr](/code/#tabcorr), you can use them to make high-precision, simulation-based predictions for galaxy clustering and lensing across a range of cosmological models.
   zenodo: https://zenodo.org/records/15588541
 - title: Lange et al. (2023)
   paper: https://scixplorer.org/abs/2023MNRAS.520.5373L/abstract
