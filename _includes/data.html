@@ -1,0 +1,13 @@
+{% for d in site.data.data %}
+<div class="data-card">
+  <div class="data-card__head">
+    <h2 id="{{ d.title | slugify }}">{{ d.title }}</h2>
+    {% if d.paper %}<span class="data-card__meta"><a href="{{ d.paper }}">Paper</a></span>{% endif %}
+  </div>
+  {{ d.text | markdownify }}
+  <p>
+    {% if d.download %}<a class="btn btn--primary" href="{{ d.download | relative_url }}"><i class="fas fa-fw fa-download"></i> Download</a>
+    {% elsif d.zenodo %}<a class="btn btn--primary" href="{% if d.zenodo contains 'http' %}{{ d.zenodo }}{% else %}https://doi.org/{{ d.zenodo }}{% endif %}"><i class="fas fa-fw fa-database"></i> Zenodo</a>{% endif %}
+  </p>
+</div>
+{% endfor %}

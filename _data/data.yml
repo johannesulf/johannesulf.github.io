@@ -1,0 +1,18 @@
+# One entry per dataset, newest first.
+#   title:    heading, usually the paper, e.g. "Lange et al. (2023)"
+#   paper:    full link to the associated paper, e.g. its SciX page (optional)
+#   text:     description (Markdown allowed)
+#   download: path of a file hosted on this site ...
+#   zenodo:   ... or a Zenodo DOI such as 10.5281/zenodo.1234567 (or a full URL).
+#             Use one of the two; if both are given, only the download is shown.
+- title: Lange et al. (2023)
+  paper: https://scixplorer.org/abs/2023MNRAS.520.5373L/abstract
+  text: >-
+    The downloadable data includes all clustering and lensing measurements as well as the maximum likelihoods and Bayesian evidences for all combinations of data and simulations.
+  download: /download/data_2301.08692.zip
+
+- title: Lange et al. (2020)
+  paper: https://scixplorer.org/abs/2021MNRAS.502.2074L/abstract
+  text: >-
+    The downloadable data includes all clustering and lensing measurements, covariances, and posteriors of the galaxy-halo connection models for each of the three stellar mass bins.
+  download: /download/data_2011.02377.zip
