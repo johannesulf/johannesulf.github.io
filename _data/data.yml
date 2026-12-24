@@ -5,6 +5,10 @@
 #   download: path of a file hosted on this site ...
 #   zenodo:   ... or a Zenodo DOI such as 10.5281/zenodo.1234567 (or a full URL).
 #             Use one of the two; if both are given, only the download is shown.
+- title: Lange et al. (2026)
+  text: >-
+    The zenodo entry for this publication includes the full estimated redshift distributions for the Dark Energy Survey (DES) Y3, the Kilo-Degree Survey (KiDS) KiDS-1000, and Hyper Suprime-Cam Y1 weak lensing catalogs.
+  zenodo: https://zenodo.org/records/15164171
 - title: TabCorr Database
   text: >-
     The TabCorr database includes correlation functions from hundreds of snapshots of the Aemulus Alpha and AbacusSummit simulations. Together with [TabCorr](/code/#tabcorr), you can use them to make high-precision, simulation-based predictions for galaxy clustering and lensing across a range of cosmological models.
