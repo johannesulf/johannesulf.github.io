@@ -265,3 +265,9 @@ figure {
     a { color: inherit; text-decoration: underline; }
   }
 }
+
+.image-credit {
+  font-size: $type-size-6;
+  opacity: 0.75;
+  p { display: inline; margin: 0; }
+}

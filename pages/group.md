@@ -3,7 +3,8 @@ permalink: /group/
 title: "Group"
 header:
   overlay_image: /images/abell_3128.webp
-  caption: "\"[Abell 3128](https://science.nasa.gov/asset/roman/abell-3128/)\" by NASA, Caltech/IPAC, STScI"
+  credit: >-
+    "[Abell 3128](https://science.nasa.gov/asset/roman/abell-3128/)," NASA, Caltech/IPAC, STScI. Cropped.
 ---
 
 <img src="{{ '/images/group.webp' | relative_url }}" alt="Group photo">
@@ -27,3 +28,5 @@ I'm always looking for new students interested in projects in astrophysics and c
 # Former Students
 
 {% for student in site.data.students.former %}{% include student.html student=student %}{% endfor %}
+
+{% include image-credit.html %}
