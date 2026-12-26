@@ -17,7 +17,8 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 12em;
+  min-height: 8em;
+  padding: 1.5em 0;
 
   .wrapper {
     width: 100%;
