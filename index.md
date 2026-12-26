@@ -1,5 +1,5 @@
 ---
-tagline: "Assistant Professor of Physics, American University"
+tagline: "Computational Astrophysicist at American University"
 header:
   overlay_image: /images/collage.webp
   credit: >-
