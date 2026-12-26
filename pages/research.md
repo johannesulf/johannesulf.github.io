@@ -3,7 +3,8 @@ permalink: /research/
 title: "Research"
 header:
   overlay_image: /images/sunset_at_kitt_peak.webp
-  caption: "\"[Sunset at Kitt Peak](https://noirlab.edu/public/images/iotw2237a/)\" by KPNO/NOIRLab/AURA/NSF/P. Marenfeld, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+  credit: >-
+    "[Sunset at Kitt Peak](https://noirlab.edu/public/images/iotw2237a/)," KPNO/NOIRLab/AURA/NSF/P. Marenfeld. Cropped. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 ---
 
 I'm an astrophysicist interested in galaxies, cosmology, and machine learning. I analyze large astronomical datasets to extract fundamental insights into our Universe, using data from the Dark Energy Spectroscopic Instrument (DESI), the Dark Energy Survey (DES), and other large astronomy surveys. Four broad questions drive my research.
@@ -59,3 +60,5 @@ Machine learning became indispensable for astrophysics well before the advent of
 I also have broad interests across astrophysics. For example, I previously published work on the high-energy emission of gamma-ray bursts, the detectability of anisotropies in the diffuse gamma-ray background induced by dark matter annihilation, and the rest-frame near-infrared emission of high-redshift galaxies.
 
 You can find a full list of my publications on [ORCID](https://orcid.org/0000-0002-2450-1366) and [SciX](https://scixplorer.org/public-libraries/NYc37mmySA2HdUg5pOzlrA).
+
+{% include image-credit.html %}

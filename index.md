@@ -1,8 +1,9 @@
 ---
 tagline: "Assistant Professor of Physics, American University"
 header:
-  overlay_image: /images/carina_nebula_complex.webp
-  caption: "\"[Carina Nebula Complex](https://science.nasa.gov/asset/roman/carina-nebula-complex/)\" by NASA, STScI, Caltech/IPAC"
+  overlay_image: /images/collage.webp
+  credit: >-
+    "[Rubin During First Look Observations](https://noirlab.edu/public/images/noirlab2521ax/)," RubinObs/NSF/DOE/NOIRLab/SLAC/AURA/H. Stockebrand; "[Webb's First Deep Field (NIRCam Image)](https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image/)," NASA, ESA, CSA, STScI; "[Zoomed-in portion of DESI’s year-five map](https://noirlab.edu/public/images/noirlab2610a/)," DESI Collaboration and DESI Member Institutions/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor, image processing: M. Zamani (NSF NOIRLab); [Illustris Simulation](https://www.illustris-project.org/media/), Illustris Collaboration. Cropped and combined. NOIRLab images: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 ---
 
 # Introduction
@@ -18,3 +19,5 @@ If you're a student interested in astronomy research, visit my [group page]({{ '
 # About Me
 
 I joined American University as an assistant professor in 2024. Originally from Germany, I completed my Ph.D. at Yale University under the supervision of Frank van den Bosch. Afterward, I was a Cosmology Fellow, appointed jointly by the University of California, Santa Cruz and Stanford University, before moving to the University of Michigan as a Leinweber Fellow at the Leinweber Institute for Theoretical Physics. Outside of work, I enjoy long-distance running, board games, and movies.
+
+{% include image-credit.html %}
