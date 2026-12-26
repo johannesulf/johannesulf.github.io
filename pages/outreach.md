@@ -25,3 +25,5 @@ Below, you can find a selection of outreach talks I've given while at Stanford a
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/9_0DekpQC6g" title="Outreach talk video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/fDyFu7IxTGY" title="Outreach talk video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+{% include image-credit.html %}
