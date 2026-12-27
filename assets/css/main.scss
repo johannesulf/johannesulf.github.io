@@ -272,3 +272,8 @@ figure {
   opacity: 0.75;
   p { display: inline; margin: 0; }
 }
+
+.toc .nav__title {
+  background: $code-background-color;
+  color: $text-color;
+}
