@@ -8,9 +8,9 @@ header:
 
 # Introduction
 
-I analyze large maps of millions of galaxies to explore dark matter and dark energy. My interests include the relationship between galaxies and dark matter, gravitational lensing, and new analysis methods for large datasets. My work draws on data from the Dark Energy Spectroscopic Instrument (DESI) and the Vera C. Rubin Observatory. Learn more on my [research]({{ '/research/' | relative_url }}) page.
+I analyze large maps of millions of galaxies to explore dark matter and dark energy. My interests include the relationship between galaxies and dark matter, gravitational lensing, and new analysis methods for large datasets. I have published more than 50 scientific articles and am part of major research collaborations such as the DESI collaboration and the Roman Science Collaboration. Learn more on my [research]({{ '/research/' | relative_url }}) page.
 
-I'm also passionate about open-source [software]({{ '/code/' | relative_url }}) for the astronomy community, such as the widely used [nautilus]({{ '/code/#nautilus' | relative_url }}) sampler for statistical parameter exploration.
+I'm passionate about open-source [software]({{ '/code/' | relative_url }}) for the astronomy community. I developed the [nautilus]({{ '/code/#nautilus' | relative_url }}) sampler for statistical parameter exploration, which has been used in more than 200 papers. I'm also the main developer of [dsigma]({{ '/code/#dsigma' | relative_url }}), a galaxy-galaxy lensing code and Astropy-affiliated package.
 
 As a faculty member in an undergraduate-only department, I'm a strong proponent of the teacher-scholar model and consider [teaching]({{ '/teaching/' | relative_url }}), [mentoring]({{ '/group/' | relative_url }}), and [public outreach]({{ '/outreach/' | relative_url }}) critical parts of my work. Students who have done research with me have won awards, published papers, and presented at large professional conferences.
 
