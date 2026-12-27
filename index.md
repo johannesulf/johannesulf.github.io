@@ -8,11 +8,15 @@ header:
 
 # Introduction
 
-I analyze large maps of millions of galaxies to explore dark matter and dark energy. I'm especially interested in the relation between galaxies and dark matter, measuring gravitational lensing, and developing new analysis methods for large datasets. My research involves observations from leading astronomical instruments such as the Dark Energy Spectroscopic Instrument (DESI) and Vera C. Rubin Observatory. Check out my [research]({{ '/research/' | relative_url }}) page to learn more about my research interests. Beyond my own research, I'm passionate about developing open-source [software]({{ '/code/' | relative_url }}) that benefits the wider astronomy community. For example, I developed the widely used [nautilus]({{ '/code/#nautilus' | relative_url }}) sampler for statistical parameter exploration. As a faculty member at an undergraduate-only department, I'm a strong proponent of the teacher-scholar model and consider [teaching]({{ '/teaching/' | relative_url }}), [mentoring]({{ '/group/' | relative_url }}), and [public outreach]({{ '/outreach/' | relative_url }}) as critical parts of my work. Students who did research with me won prizes and awards, published papers, and presented at large professional conferences.
+I analyze large maps of millions of galaxies to explore dark matter and dark energy. My interests include the relationship between galaxies and dark matter, gravitational lensing, and new analysis methods for large datasets. My work draws on data from the Dark Energy Spectroscopic Instrument (DESI) and the Vera C. Rubin Observatory. Learn more on my [research]({{ '/research/' | relative_url }}) page.
+
+I'm also passionate about open-source [software]({{ '/code/' | relative_url }}) for the astronomy community, such as the widely used [nautilus]({{ '/code/#nautilus' | relative_url }}) sampler for statistical parameter exploration.
+
+As a faculty member in an undergraduate-only department, I'm a strong proponent of the teacher-scholar model and consider [teaching]({{ '/teaching/' | relative_url }}), [mentoring]({{ '/group/' | relative_url }}), and [public outreach]({{ '/outreach/' | relative_url }}) critical parts of my work. Students who have done research with me have won awards, published papers, and presented at large professional conferences.
 
 If you're a student interested in astronomy research, visit my [group page]({{ '/group/' | relative_url }}) to see what other students have explored with me and how you can join.
 
-# News and Milestones
+# Recent News
 
 {% include news.html %}
 
