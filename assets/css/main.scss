@@ -274,6 +274,12 @@ figure {
 }
 
 .toc .nav__title {
+  background: rgba($primary-color, 0.1);
+  color: $text-color;
+}
+
+.toc .active a {
   background: rgba($primary-color, 0.2);
   color: $text-color;
+  box-shadow: inset 3px 0 0 $primary-color;
 }
