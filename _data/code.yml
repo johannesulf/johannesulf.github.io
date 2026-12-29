@@ -1,5 +1,5 @@
 - name: nautilus
-  logo: /images/nautilus_logo.webp
+  logo: /images/nautilus.webp
   tagline: High-Efficiency Bayesian Nested Sampling
   text: >-
     I developed nautilus, a Bayesian inference sampler that estimates posteriors and evidences, like MCMC and nested sampling codes such as emcee and dynesty. It uses neural networks to build efficient proposal distributions. In my benchmarks, this often makes it more than an order of magnitude more efficient than existing samplers. The paper describing the algorithm, [Lange (2023)](https://scixplorer.org/abs/2023MNRAS.525.3181L/abstract), has been cited more than 200 times.
@@ -12,7 +12,7 @@
   docs: https://nautilus-sampler.readthedocs.io
 
 - name: dsigma
-  logo: /images/dsigma_logo.webp
+  logo: /images/dsigma.webp
   tagline: User-Friendly Galaxy-Galaxy Lensing Package
   text: >-
     Together with Song Huang and Alexie Leauthaud, I developed dsigma, a fast galaxy-galaxy lensing package. It works with lensing catalogs from DECADE, DES, HSC, KiDS, and other surveys, and its documentation includes worked examples for each. dsigma has been peer reviewed by pyOpenSci, is an astropy-affiliated package, and has been used in many papers by other groups.
