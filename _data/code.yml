@@ -15,7 +15,7 @@
   logo: /images/dsigma.webp
   tagline: User-Friendly Galaxy-Galaxy Lensing Package
   text: >-
-    Together with Song Huang and Alexie Leauthaud, I developed dsigma, a fast galaxy-galaxy lensing package. It works with lensing catalogs from DECADE, DES, HSC, KiDS, and other surveys, and its documentation includes worked examples for each. dsigma has been peer reviewed by pyOpenSci, is an astropy-affiliated package, and has been used in many papers by other groups.
+    Together with Song Huang and Alexie Leauthaud, I developed dsigma, a fast galaxy-galaxy lensing package. It works with lensing catalogs from DECADE, DES, HSC, KiDS, and other surveys, and its documentation includes worked examples for each. dsigma has been peer reviewed by pyOpenSci, is an Astropy-affiliated package, and has been used in many papers by other groups.
   install: pip install dsigma
   cite:
     text: Lange & Huang (2022)
