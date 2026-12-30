@@ -1,5 +1,4 @@
 ---
-classes: wide
 tagline: "Computational Astrophysicist at American University"
 header:
   overlay_image: /images/collage.webp
