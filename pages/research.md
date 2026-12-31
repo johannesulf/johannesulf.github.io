@@ -14,7 +14,7 @@ I'm an astrophysicist interested in galaxies, cosmology, and machine learning. I
 * Does Einstein's theory of gravity, general relativity, hold on large cosmological scales?
 * What are the best methods to extract information from large astronomical datasets in an unbiased and maximally informative way?
 
-Most of my research projects touch on one, two, or all three of the following themes.
+Most of my research projects touch on one, two, or all three of the following themes. You can find a full list of my publications on [ORCID](https://orcid.org/0000-0002-2450-1366) and [SciX](https://scixplorer.org/public-libraries/NYc37mmySA2HdUg5pOzlrA).
 
 # Galaxies and Dark Matter
 
@@ -44,7 +44,7 @@ Gravitational lensing, the deflection of light by gravity, distorts the apparent
 
 # Machine Learning and Astrostatistics
 
-{% include figure image_path="/images/machine_learning.webp" alt="Machine Learning" %}
+{% include figure image_path="/images/machine_learning.webp" alt="Simulated map of the universe with galaxies from a full simulation (orange) and from a machine-learning prediction (blue)" caption="Example application of machine learning. Simulating galaxy formation with all the relevant physics (orange) is computationally expensive. Instead, we can run a cheap simulation of gravity alone and use machine learning to predict where galaxies form (blue). This approach was used in Alex Doytcheva's paper, as described below." %}
 
 Machine learning became indispensable for astrophysics well before the advent of large language models. In my work, I continuously develop new methods to solve hard statistical problems.
 
@@ -58,7 +58,5 @@ Machine learning became indispensable for astrophysics well before the advent of
 # Other Research
 
 I also have broad interests across astrophysics. For example, I previously published work on the high-energy emission of gamma-ray bursts, the detectability of anisotropies in the diffuse gamma-ray background induced by dark matter annihilation, and the rest-frame near-infrared emission of high-redshift galaxies.
-
-You can find a full list of my publications on [ORCID](https://orcid.org/0000-0002-2450-1366) and [SciX](https://scixplorer.org/public-libraries/NYc37mmySA2HdUg5pOzlrA).
 
 {% include image-credit.html %}
