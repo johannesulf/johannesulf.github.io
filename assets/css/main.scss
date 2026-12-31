@@ -306,3 +306,18 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   color: $text-color;
   box-shadow: inset 3px 0 0 $primary-color;
 }
+
+// Half-width figure: floats left so text wraps around it; the caption is as wide as the image.
+figure.half {
+  @include breakpoint($small) {
+    float: left;
+    width: 50%;
+    margin: 0.5em 1.5em 1em 0;
+
+    > img,
+    > a { width: 100%; }
+  }
+
+  // Let long credit strings (DOE/KPNO/NOIRLab/...) break so they stay inside the caption.
+  figcaption { overflow-wrap: anywhere; }
+}

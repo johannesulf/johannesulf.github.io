@@ -11,16 +11,16 @@ I'm an astrophysicist interested in galaxies, cosmology, and machine learning. I
 
 * What are the properties of dark energy and dark matter, and does the standard model of cosmology predict them correctly?
 * What is the relationship between galaxies and dark matter halos, the so-called galaxy-halo connection?
-* Does general relativity hold on cosmological scales? Does it correctly predict both the observed cosmic gravitational lensing and the dynamics of galaxies?
+* Does Einstein's theory of gravity, general relativity, hold on large cosmological scales?
 * What are the best methods to extract information from large astronomical datasets in an unbiased and maximally informative way?
 
 Most of my research projects touch on one, two, or all three of the following themes.
 
 # Galaxies and Dark Matter
 
-{% include figure image_path="/images/illustris.webp" alt="Illustris Simulation" caption="Image Credit: [Illustris Collaboration](https://www.illustris-project.org/media/)" %}
+{% include figure image_path="/images/desi_map.webp" alt="DESI galaxy map" class="half" caption='A zoomed-in portion of the galaxy map from the Dark Energy Spectroscopic Instrument (DESI). Each dot is a real galaxy. My research focuses on analyzing the distribution of galaxies down to the smallest scales visible in this image. Image credit: "[Zoomed-in portion of DESI’s year-five map](https://noirlab.edu/public/images/noirlab2610a/)," DESI Collaboration and DESI Member Institutions/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor, image processing: M. Zamani (NSF NOIRLab). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)' %}
 
-In the standard model of cosmology, dark matter halos, structures of dark matter, are the seeds around which gas condenses to form stars and galaxies. While the distribution of dark matter is an important ingredient in cosmology, the relationship between dark matter and galaxies, the galaxy-halo connection, is critical to our understanding of galaxy formation and evolution. My work concentrates on non-linear scales, where gravity has made the matter distribution highly complex and questions about cosmology and the galaxy-halo connection are closely connected. These scales are challenging to interpret: they must be modeled with simulations, and significant uncertainties remain regarding how galaxies form and evolve. At the same time, they are expected to give the strongest constraints on cosmological parameters.
+In the standard model of cosmology, dark matter halos, structures of dark matter, are the seeds around which gas condenses to form stars and galaxies. While the distribution of dark matter is an important ingredient in cosmology, the relationship between dark matter and galaxies, the galaxy-halo connection, is critical to our understanding of how galaxies form and evolve. My work concentrates on small, non-linear scales, where gravity has made the matter distribution highly complex and questions about cosmology and the galaxy-halo connection are closely connected. These scales are challenging to interpret: they must be modeled with simulations, and significant uncertainties remain regarding how galaxies form and evolve. At the same time, they are expected to give the strongest constraints on cosmological parameters.
 
 ### Key Papers
 {:.no_toc}
