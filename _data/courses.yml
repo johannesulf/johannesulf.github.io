@@ -8,6 +8,10 @@
 #     role:         only if it differs from the section heading, e.g. Lab Leader (optional)
 - heading: Courses as Instructor
   courses:
+    - term: Spring 2027
+      number: Physics 230
+      title: Changing Views of the Universe
+      institution: American University
     - term: Fall 2026
       number: AU Core 105
       title: Reality after Einstein
