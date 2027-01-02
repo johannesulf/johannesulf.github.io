@@ -9,6 +9,16 @@ header:
 
 {% include featured_courses.html %}
 
+# Teaching Philosophy
+
+I believe a commitment to evidence-based teaching is critical for college educators. An excellent reference is James Lang's book [_Small Teaching_](https://www.jamesmlang.com/books), which outlines a number of highly effective, science-based strategies for college teaching. In the classroom, I place particular emphasis on the following teaching practices.
+
+* __Active Learning__: Learning outcomes improve substantially when students are actively engaged in the classroom rather than passively listening to a lecture. In my classes, I avoid speaking for long stretches. Instead, I mix direct content delivery with active learning elements such as think-pair-share, jigsaw activities, and peer instruction. For example, instead of telling students how the ancient Greeks determined the circumference of the Earth, I have students calculate it from [Eratosthenes' measurements](https://www.youtube.com/watch?v=G8cbIWMv0rI).
+* __Formative Assessments__: Frequent formative assessments, such as low-stakes quizzes, student presentations, and class discussions, serve a dual purpose. On the one hand, they allow me to adjust my teaching to student needs in real time. On the other hand, they motivate students and improve their learning outcomes due to continued recall and practice. I find frequent assessments particularly important for upper-level physics classes where concepts such as quantum mechanics or special relativity take continued practice.
+* __Student Feedback__: I supplement teacher-driven formative assessments with direct opportunities for student feedback. For example, during most class sessions, I ask students to write minute papers with feedback on the class. This has prompted me to, for example, develop guiding questions for challenging reading assignments and to adjust the frequency of low-stakes quizzes. Allowing students to shape their learning is important for student engagement and belonging.
+
+In line with my commitment to evidence-based teaching, I believe it's critical to constantly reflect and adjust my teaching in line with developing student needs and new results from the physics-education literature. I am particularly grateful to Yale's Poorvu Center for Teaching and Learning, UMich's Center for Research on Learning and Teaching, AU's Center for Faculty Excellence, and the Physics and Astronomy Faculty Teaching Institute for shaping my teaching.
+
 {% include courses.html %}
 
 # Selected Student Comments
