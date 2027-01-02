@@ -14,3 +14,11 @@
     From the heliocentric model to exoplanets and the Big Bang, our understanding of the Universe has never been greater. It may seem obvious from today's perspective that we no longer believe in outdated theories such as the geocentric model, the idea that the Milky Way is the only galaxy, or an eternal Universe. But how do we know? In this course, my students and I explore the history of our understanding of the Universe, from antiquity to the 21st century. We also read key primary texts from influential figures such as Archimedes, Copernicus, Kant, and Vera Rubin. We examine the historical context of important debates, along with the religious, philosophical, and scientific arguments and counterarguments. In the process, students gain insight into the nature of scientific theories and reasoning. Additionally, they explore the reciprocal relationship between science, philosophy, religion, and society.
   image: /images/athens.webp
   alt: School of Athens
+
+- title: Data Mining and Machine Learning for Natural Sciences
+  number: Physics 396
+  institution: American University
+  text: >-
+    Data mining and machine learning have become indispensable tools in quantitative sciences like physics, astronomy, biology, and chemistry. Today, researchers have access to a wide variety of data analysis tools to help identify trends in large data sets. In this course, students gain an overview of fundamental machine learning algorithms such as principal component analysis, random forests, neural networks, and Gaussian mixture models. We also learn how to visualize and interpret the results. The goal of this course is to be hands-on, with a strong focus on applying concepts to real-world problems rather than focusing on theoretical derivations. Each week, we students apply pre-built algorithms from standard libraries to interesting problems. This course uses widely used Python packages such as NumPy, Matplotlib, and scikit-learn. Basic experience with a modern programming language is required, but no prior familiarity with Python or the packages mentioned above is necessary.
+  image: /images/mcmc.webp
+  alt: Markov chain Monte Carlo
