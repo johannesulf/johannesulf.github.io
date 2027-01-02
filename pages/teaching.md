@@ -5,6 +5,10 @@ header:
   overlay_image: /images/yale_2.webp
 ---
 
+# Featured Courses
+
+{% include featured_courses.html %}
+
 {% include courses.html %}
 
 # Selected Student Comments

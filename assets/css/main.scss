@@ -224,8 +224,8 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   }
 }
 
-// Cards on the Code and Data pages (title, tagline, logo, text, buttons).
-.code-card, .data-card {
+// Cards on the Code, Data, and Teaching pages (title, tagline, logo or image, text, buttons).
+.code-card, .data-card, .course-card {
   margin: 1.5em 0;
   padding: 1.25em;
   border: 1px solid $border-color;
@@ -234,7 +234,7 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   // No extra space below the last element in the card.
   > :last-child { margin-bottom: 0; }
 
-  // Title block on the left, logo on the right; wraps on narrow screens.
+  // Title block on the left, logo or image on the right; wraps on narrow screens.
   &__head {
     display: flex;
     flex-wrap: wrap;
@@ -255,8 +255,9 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   // Muted link to the paper (Data cards).
   &__meta { font-size: $type-size-5; opacity: 0.65; }
 
-  // Logos are pushed right and kept small so they never dominate the card.
-  &__logo {
+  // Logos and images are pushed right and kept small so they never dominate the card.
+  &__logo,
+  &__image {
     max-width: 100%;
     max-height: 4rem;
     width: auto;
@@ -264,6 +265,9 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
     margin-left: auto;
     border-radius: $border-radius;
   }
+  // Representative image on Featured Courses cards: larger than a logo, but never
+  // more than 40% of the card width.
+  &__image { max-width: 40%; max-height: 6rem; }
 
   // Install command shown as a small code-style pill.
   &__install {

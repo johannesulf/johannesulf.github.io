@@ -1,0 +1,12 @@
+{% for c in site.data.featured_courses %}
+<div class="course-card">
+  <div class="course-card__head">
+    <div>
+      <h2 class="no_toc">{{ c.title }}</h2>
+      <p class="course-card__tagline">{{ c.number }} · {{ c.institution }}</p>
+    </div>
+    {% if c.image %}<img class="course-card__image" src="{{ c.image | relative_url }}" alt="{{ c.alt | default: c.title }}">{% endif %}
+  </div>
+  {{ c.text | markdownify }}
+</div>
+{% endfor %}

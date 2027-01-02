@@ -1,0 +1,16 @@
+# Featured courses shown as cards at the top of the Teaching page.
+# The teaching history (terms, how often) lives only in courses.yml, so it
+# never has to be updated here.
+#   title:        course title
+#   number:       e.g. Physics 230
+#   institution:  where you teach it
+#   text:         description (Markdown allowed)
+#   image:        path of a representative image, shown top right (optional)
+#   alt:          alt text for the image (optional, defaults to the title)
+- title: Changing Views of the Universe
+  number: Physics 230
+  institution: American University
+  text: >-
+    From the heliocentric model to exoplanets and the Big Bang, our understanding of the Universe has never been greater. It may seem obvious from today's perspective that we no longer believe in outdated theories such as the geocentric model, the idea that the Milky Way is the only galaxy, or an eternal Universe. But how do we know? In this course, my students and I explore the history of our understanding of the Universe, from antiquity to the 21st century. We also read key primary texts from influential figures such as Archimedes, Copernicus, Kant, and Vera Rubin. We examine the historical context of important debates, along with the religious, philosophical, and scientific arguments and counterarguments. In the process, students gain insight into the nature of scientific theories and reasoning. Additionally, they explore the reciprocal relationship between science, philosophy, religion, and society.
+  image: /images/athens.webp
+  alt: School of Athens
