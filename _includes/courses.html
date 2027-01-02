@@ -1,0 +1,14 @@
+{% for section in site.data.courses %}
+<h1 id="{{ section.heading | slugify }}">{{ section.heading }}</h1>
+<ul class="courses">
+  {% for c in section.courses %}
+  <li class="courses__item">
+    <span class="courses__term">{{ c.term }}</span>
+    <div class="courses__body">
+      <div><strong>{{ c.number }}</strong>, {{ c.title }}</div>
+      <div class="courses__meta">{% if c.role %}{{ c.role }} · {% endif %}{{ c.institution }}</div>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}

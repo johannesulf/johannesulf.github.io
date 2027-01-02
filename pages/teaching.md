@@ -5,27 +5,7 @@ header:
   overlay_image: /images/yale_2.webp
 ---
 
-# Courses at American University
-
-* AU Core 105, Reality after Einstein, Instructor, Fall 2026
-* Physics 110, Principles of Physics I, Lab Instructor, Fall 2026
-* Physics 230, Changing Views of the Universe, Instructor, Spring 2026
-* Physics 396, Data Mining and Machine Learning for Natural Sciences, Instructor, Fall 2025
-* Physics 230, Changing Views of the Universe, Instructor, Spring 2025
-* Physics 331, Modern Physics, Instructor, Fall 2024
-
-# Courses at the University of Michigan
-
-* Astronomy 127, Naked-Eye Astronomy, Instructor, Fall 2023
-
-# Courses at Yale University
-
-* Astronomy 356, Astrostatistics and Data Mining, Lab Leader, Spring 2018
-* Astronomy 155, Introduction to Astronomical Observing, Lab TA, Fall 2017
-* Astronomy 356, Astrostatistics and Data Mining, Lab Leader, Spring 2016
-* Astronomy 170, Introduction to Cosmology, Section Leader, Fall 2015
-* Physics 343, Gravity, Astrophysics, and Cosmology, Grader, Spring 2015
-* Astronomy 155, Introduction to Astronomical Observing, Lab TA, Fall 2014
+{% include courses.html %}
 
 # Selected Student Comments
 

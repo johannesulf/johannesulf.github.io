@@ -1,0 +1,72 @@
+# Course listing for the Teaching page. One section per role, newest course first.
+#   heading:      section heading (courses are grouped by your role)
+#   courses:      list of courses in that section, each with:
+#     term:         e.g. Fall 2026
+#     number:       e.g. Physics 230
+#     title:        course title
+#     institution:  where it was taught
+#     role:         only if it differs from the section heading, e.g. Lab Leader (optional)
+- heading: Courses as Instructor
+  courses:
+    - term: Fall 2026
+      number: AU Core 105
+      title: Reality after Einstein
+      institution: American University
+    - term: Fall 2026
+      number: Physics 110
+      title: Principles of Physics I
+      role: Lab Instructor
+      institution: American University
+    - term: Spring 2026
+      number: Physics 230
+      title: Changing Views of the Universe
+      institution: American University
+    - term: Fall 2025
+      number: Physics 396
+      title: Data Mining and Machine Learning for Natural Sciences
+      institution: American University
+    - term: Spring 2025
+      number: Physics 230
+      title: Changing Views of the Universe
+      institution: American University
+    - term: Fall 2024
+      number: Physics 331
+      title: Modern Physics
+      institution: American University
+    - term: Fall 2023
+      number: Astronomy 127
+      title: Naked-Eye Astronomy
+      institution: University of Michigan
+
+- heading: Courses as Teaching Assistant
+  courses:
+    - term: Spring 2018
+      number: Astronomy 356
+      title: Astrostatistics and Data Mining
+      role: Lab Leader
+      institution: Yale University
+    - term: Fall 2017
+      number: Astronomy 155
+      title: Introduction to Astronomical Observing
+      role: Lab TA
+      institution: Yale University
+    - term: Spring 2016
+      number: Astronomy 356
+      title: Astrostatistics and Data Mining
+      role: Lab Leader
+      institution: Yale University
+    - term: Fall 2015
+      number: Astronomy 170
+      title: Introduction to Cosmology
+      role: Section Leader
+      institution: Yale University
+    - term: Spring 2015
+      number: Physics 343
+      title: Gravity, Astrophysics, and Cosmology
+      role: Grader
+      institution: Yale University
+    - term: Fall 2014
+      number: Astronomy 155
+      title: Introduction to Astronomical Observing
+      role: Lab TA
+      institution: Yale University

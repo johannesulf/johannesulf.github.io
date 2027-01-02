@@ -305,3 +305,31 @@ $hero-box-bg: rgba(40, 40, 40, 0.45);
   color: $text-color;
   box-shadow: inset 3px 0 0 $primary-color;
 }
+
+// Teaching page course list: term in a fixed column, course details beside it.
+// Stacks (term above details) on narrow screens.
+.courses {
+  list-style: none;
+  margin: 0 0 1.5em;
+  padding: 0;
+
+  &__item {
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0.5em 0;
+    border-bottom: 1px solid $border-color;
+
+    &:last-child { border-bottom: 0; }
+  }
+
+  &__term { flex: 0 0 7em; color: $muted-text-color; white-space: nowrap; }
+  &__body { flex: 1; min-width: 0; }
+
+  // Role and institution, in small muted text under the course name.
+  &__meta { font-size: $type-size-6; color: $muted-text-color; }
+
+  @media (max-width: 36em) {
+    &__item { flex-direction: column; gap: 0; }
+  }
+}
